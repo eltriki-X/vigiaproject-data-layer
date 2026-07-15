@@ -1,0 +1,19 @@
+target_table: silver.valor_ganado_costes_reales.dim_clave_control
+source_table: bronze.sap_bw.zpsrepl1_021_sf_md_zbwpsccon
+pk_cols:
+- clave_control_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  zbwpsccon_level01_member_name: clave_control_id
+  zbwpsccon_level01_description: clave_control_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - clave_control_id
+schedule_groups:
+- 'daily_05_15'

@@ -1,0 +1,26 @@
+resources:
+  jobs:
+    spokedata_setup:
+      name: "[${bundle.target}] Spokedata Setup"
+      tasks:
+        - task_key: provision_infrastructure
+          max_retries: 0
+          notebook_task:
+            notebook_path: ../src/engine/00_provision_infrastructure.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+              config_schema: ${var.config_schema}
+
+        - task_key: sync_yaml_configs
+          depends_on:
+            - task_key: provision_infrastructure
+          max_retries: 1
+          min_retry_interval_millis: 30000
+          notebook_task:
+            notebook_path: ../src/engine/01_sync_yaml_configs.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+              config_schema: ${var.config_schema}
+          libraries:
+            - pypi:
+                package: pyyaml

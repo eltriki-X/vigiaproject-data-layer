@@ -1,0 +1,19 @@
+target_table: gold.cdu_compliance.taxonomy_companies
+load_mode: overwrite
+pk_cols: []
+active: true
+cluster_cols: []
+description: null
+full_query_sql: |
+  SELECT
+    code, name, sedol, duns, cusip, isin, company_code, code_status, 
+    company_type_code, company_type_name, list_status, company_name, 
+    newscoded_status, aliases, auto_aliases, local_name, region_code, 
+    region_name, iso2, iso3, primary_industry_code, primary_industry_name, 
+    immediate_parent_code, ultimate_parent_code, creation_datetime, 
+    modification_datetime, dj_ticker, ticker, ticker_exchange, exchange, 
+    primary_exchange, address_1, address_2, address_3, city, state_province, 
+    postal_code, registration_id, primary_domain
+  FROM {{silver}}.compliance.taxonomy_companies_extended
+schedule_groups:
+  - factiva_on_demand

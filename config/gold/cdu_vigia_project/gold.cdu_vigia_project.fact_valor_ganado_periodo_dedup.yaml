@@ -1,0 +1,14 @@
+target_table: gold.cdu_vigia_project.fact_valor_ganado_periodo_dedup
+load_mode: overwrite
+pk_cols: []
+active: false
+cluster_cols: []
+description: null
+full_query_sql: |-
+  SELECT
+    f.ac, f.area_control, f.bac_lb, f.bac_oper, f.centro_costo_id, f.clave_control_id, f.control, f.cost_element_id, f.cpi_1, f.cpi_2, f.cpi_var, f.eac_2, f.eac_max, f.eac_min, f.eac_prob, f.ev, f.fecha_fin_temprana, f.fecha_inicio_temprana, f.grafo_id, f.lb, f.moneda, f.operacion_id, f.pep_id, f.planta_id, f.porcentaje_avance, f.porcentaje_avance_plan, f.proyecto_id, f.puesto_trabajo_id, f.pv_lb, f.pv_oper, f.spi, f.spi_var, f.suboperacion_id, f.sv, f.sv_var, f.tipo_objeto_id, f.version_simulacion, f.year, f.year_month, d1.centro_costo_descripcion, d2.clave_control_descripcion, d3.cost_element_descripcion, d4.grafo_descripcion, d5.operacion_descripcion, d6.pep_descripcion, d7.planta_descripcion, d8.proyecto_descripcion, d9.puesto_trabajo_descripcion, d10.suboperacion_descripcion, d11.tipo_objeto_descripcion
+  FROM {{silver}}.valor_ganado.fact_valor_ganado_periodo_dedup f
+  LEFT JOIN {{silver}}.valor_ganado.dim_centro_costo d1 ON f.centro_costo_id = d1.centro_costo_id LEFT JOIN {{silver}}.valor_ganado.dim_clave_control d2 ON f.clave_control_id = d2.clave_control_id LEFT JOIN {{silver}}.valor_ganado.dim_cost_element d3 ON f.cost_element_id = d3.cost_element_id LEFT JOIN {{silver}}.valor_ganado.dim_grafo d4 ON f.grafo_id = d4.grafo_id LEFT JOIN {{silver}}.valor_ganado.dim_operacion d5 ON f.operacion_id = d5.operacion_id LEFT JOIN {{silver}}.valor_ganado.dim_pep d6 ON f.pep_id = d6.pep_id LEFT JOIN {{silver}}.valor_ganado.dim_planta d7 ON f.planta_id = d7.planta_id LEFT JOIN {{silver}}.valor_ganado.dim_proyecto d8 ON f.proyecto_id = d8.proyecto_id LEFT JOIN {{silver}}.valor_ganado.dim_puesto_trabajo d9 ON f.puesto_trabajo_id = d9.puesto_trabajo_id LEFT JOIN {{silver}}.valor_ganado.dim_suboperacion d10 ON f.suboperacion_id = d10.suboperacion_id LEFT JOIN {{silver}}.valor_ganado.dim_tipo_objeto d11 ON f.tipo_objeto_id = d11.tipo_objeto_id
+  WHERE 1 = 1
+schedule_groups:
+- daily_04_15

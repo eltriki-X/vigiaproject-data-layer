@@ -1,0 +1,89 @@
+target_table: silver.planificacion_evms.fact_camino_critico_evms
+source_table: bronze.sap_bw.zps_ccc02_001_sf_fact_camino_critico_evms
+pk_cols:
+- version_simulacion
+- safran_id
+- secuencia_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: fact
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  col_0_calmonth2_level01_member_name: year_month
+  col_0_calyear_level01_member_name: year
+  col_0_fiscper3_level01_member_name: posting_period
+  col_0_fiscper_level01_member_name: fiscal_period
+  col_0_fiscyear_level01_member_name: fiscal_year_id
+  col_0_me_ps_vers_level01_member_name: version_simulacion
+  col_0_project_level01_member_name: proyecto_id
+  col_0_workcenter_level01_member_name: puesto_trabajo_id
+  col_4_zps_ccc02_zbwpsntws_level01_member_name: grafo_simulacion_id
+  col_4_zps_ccc02_zbwpsnwas_level01_member_name: operacion_simulacion_id
+  measures_3_zpz7_wmwt3_brxoqiljtctwqr0: sv
+  measures_3_zpz7_wmwt3_brxoqiljtctwx2_k: cv
+  measures_3_zpz7_wmwt3_brxoqiljtctx3_e4: cpi
+  measures_3_zpz7_wmwt3_brxoqiljtctx9_po: spi
+  measures_3_zpz7_wmwt3_brxoqiljtctxg18: avance
+  measures_3_zpz7_wmwt3_brxoqiljtctxmcs: pv
+  measures_3_zpz7_wmwt3_brxoqiljtctxsoc: bac
+  measures_3_zpz7_wmwt3_brxoqiljtctxyzw: ac
+  measures_3_zpz7_wmwt3_brxoqiljtcty5_bg: ev
+  measures_3_zpz7_wmwt3_brxoqiljtcu0964: duracion_real
+  measures_3_zpz7_wmwt3_brxoqiljtcu0_fho: duracion_lb
+  measures_3_zpz7_wmwt3_brxoqiljtcu0_lt8: duracion_safran
+  measures_3_zpz7_wmwt3_brxoqiljtcu0_ygc: holgura_libre
+  measures_3_zpz7_wmwt3_brxoqiljtcu14_rw: holgura_total
+  measures_3_zpz7_wmwt3_brxoqiljtcu38_mk: avance_lb
+  zps_descc_level01_member_name: descripcion
+  zpsfefinl_level01_member_name: fecha_estimada_fin_lb
+  zpsfefinr_level01_member_name: fecha_fin_real
+  zpsfefins_level01_member_name: fecha_estimada_fin_safran
+  zpsfeinil_level01_member_name: fecha_estimada_inicio_lb
+  zpsfeinir_level01_member_name: fecha_inicio_real
+  zpsfeinis_level01_member_name: fecha_estimada_inicio_safran
+  zpsfilfrp_level01_member_name: indicador_filtro
+  zpsnetid_level01_member_name: safran_id
+  zpsseqsf_level01_member_name: secuencia_id
+cast_map:
+  sv: double
+  cv: double
+  cpi: double
+  spi: double
+  avance: double
+  pv: double
+  bac: double
+  ac: double
+  ev: double
+  duracion_real: double
+  duracion_lb: double
+  duracion_safran: double
+  holgura_libre: double
+  holgura_total: double
+  avance_lb: double
+  fecha_estimada_fin_lb:
+    type: date
+    format: yyyyMMdd
+  fecha_fin_real:
+    type: date
+    format: yyyyMMdd
+  fecha_estimada_fin_safran:
+    type: date
+    format: yyyyMMdd
+  fecha_estimada_inicio_lb:
+    type: date
+    format: yyyyMMdd
+  fecha_inicio_real:
+    type: date
+    format: yyyyMMdd
+  fecha_estimada_inicio_safran:
+    type: date
+    format: yyyyMMdd
+dq_rules:
+  not_null:
+  - version_simulacion
+  - safran_id
+  - secuencia_id
+schedule_groups:
+- 'daily_05_15'

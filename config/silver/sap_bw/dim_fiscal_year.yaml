@@ -1,0 +1,19 @@
+target_table: silver.planificacion_evms.dim_fiscal_year
+source_table: bronze.sap_bw.zps_ccc02_001_sf_md_0fiscyear
+pk_cols:
+- fiscal_year_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  col_0_fiscyear_level01_member_name: fiscal_year_id
+  col_0_fiscyear_level01_description: fiscal_year_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - fiscal_year_id
+schedule_groups:
+- 'daily_05_15'

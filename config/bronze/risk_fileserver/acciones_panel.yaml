@@ -1,0 +1,9 @@
+target_table: bronze.risk_fileserver.acciones_panel
+source_path: /Volumes/bronze/dl_config/landing/risk_fileserver/acciones_panel/
+file_format: csv
+checkpoint_name: bronze.risk_fileserver.acciones_panel
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/risk_fileserver/acciones_panel/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/risk_fileserver/acciones_panel/
+active: false
+schedule_groups:
+- 'daily_04_15'

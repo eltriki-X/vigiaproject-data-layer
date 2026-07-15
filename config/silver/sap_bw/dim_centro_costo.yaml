@@ -1,0 +1,19 @@
+target_table: silver.valor_ganado.dim_centro_costo
+source_table: bronze.sap_bw.zpsrepl1_002_sf_md_0workcenter__0costcenter
+pk_cols:
+- centro_costo_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  col_0_workcenter_0_costcenter_level01_member_name: centro_costo_id
+  col_0_workcenter_0_costcenter_level01_description: centro_costo_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - centro_costo_id
+schedule_groups:
+- 'daily_05_15'

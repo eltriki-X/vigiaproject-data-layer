@@ -1,0 +1,20 @@
+target_table: silver.compliance.factiva_news_migration
+source_table: bronze.factiva.news_migration
+pk_cols: 'an'
+dedupe_order_expr: 'modification_datetime desc'
+table_type: 'fact'
+struct_column: ''
+active: false
+cluster_cols: []
+description: 'Factiva News Migration Data'
+rename_map: {}
+cast_map:
+  publication_date: timestamp_ms
+  publication_datetime: timestamp_ms
+  modification_date: timestamp_ms
+  modification_datetime: timestamp_ms
+  ingestion_datetime: timestamp_ms
+  word_count: int
+dq_rules: null
+schedule_groups:
+- 'factiva_on_demand'

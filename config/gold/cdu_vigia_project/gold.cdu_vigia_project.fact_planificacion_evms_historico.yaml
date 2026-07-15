@@ -1,0 +1,14 @@
+target_table: gold.cdu_vigia_project.fact_planificacion_evms_historico
+load_mode: overwrite
+pk_cols: []
+active: false
+cluster_cols: []
+description: null
+full_query_sql: |-
+  SELECT
+    f.ac, f.avance, f.avance_lb, f.bac, f.cpi, f.cv, f.descripcion, f.duracion_lb, f.duracion_real, f.duracion_safran, f.ev, f.fecha_estimada_fin_lb, f.fecha_estimada_fin_safran, f.fecha_estimada_inicio_lb, f.fecha_estimada_inicio_safran, f.fecha_fin_real, f.fecha_inicio_real, f.fiscal_period, f.fiscal_year_id, f.grafo_simulacion_id, f.holgura_libre, f.holgura_total, f.indicador_filtro, f.operacion_simulacion_id, f.posting_period, f.proyecto_id, f.puesto_trabajo_id, f.pv, f.safran_id, f.secuencia_id, f.spi, f.sv, f.version_simulacion, f.year, f.year_month, d1.fiscal_year_descripcion, d2.grafo_simulacion_descripcion, d3.operacion_simulacion_descripcion, d5.puesto_trabajo_descripcion
+  FROM {{silver}}.planificacion_evms.fact_camino_critico_evms f
+  LEFT JOIN {{silver}}.planificacion_evms.dim_fiscal_year d1 ON f.fiscal_year_id = d1.fiscal_year_id LEFT JOIN {{silver}}.planificacion_evms.dim_grafo_simulacion d2 ON f.grafo_simulacion_id = d2.grafo_simulacion_id LEFT JOIN {{silver}}.planificacion_evms.dim_operacion_simulacion d3 ON f.operacion_simulacion_id = d3.operacion_simulacion_id LEFT JOIN {{silver}}.planificacion_evms.dim_proyecto d4 ON f.proyecto_id = d4.proyecto_id LEFT JOIN {{silver}}.planificacion_evms.dim_puesto_trabajo d5 ON f.puesto_trabajo_id = d5.puesto_trabajo_id
+  WHERE 1 = 1
+schedule_groups:
+- daily_04_15

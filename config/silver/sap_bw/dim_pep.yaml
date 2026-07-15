@@ -1,0 +1,19 @@
+target_table: silver.valor_ganado_costes_reales.dim_pep
+source_table: bronze.sap_bw.zpsrepl1_021_sf_md_zbwpsosub__0wbs_elemt
+pk_cols:
+- pep_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  zbwpsosub_0_wbs_elemt_level01_member_name: pep_id
+  zbwpsosub_0_wbs_elemt_level01_description: pep_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - pep_id
+schedule_groups:
+- 'daily_05_15'

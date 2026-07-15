@@ -1,0 +1,13 @@
+target_table: gold.cdu_vigia_project.fact_acciones_panel_dedup
+load_mode: overwrite
+pk_cols: []
+active: false
+cluster_cols: []
+description: null
+full_query_sql: |-
+  SELECT
+    f.meeting_minutes_number, f.action_number, f.action, f.responsible, f.due_date, f.action_status, f.follow_up
+  FROM {{silver}}.riesgos.fact_acciones_panel_dedup f
+  WHERE 1 = 1
+schedule_groups:
+- daily_04_15

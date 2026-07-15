@@ -1,0 +1,9 @@
+target_table: bronze.factiva.news_streams
+source_path: /Volumes/bronze/dl_config/factiva_landing/news_streams/
+file_format: json
+checkpoint_name: bronze.factiva.news_streams
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/factiva/news_streams/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/factiva/news_streams/
+active: true
+schedule_groups:
+- 30_min

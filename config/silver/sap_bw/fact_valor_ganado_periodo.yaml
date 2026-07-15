@@ -1,0 +1,92 @@
+target_table: silver.valor_ganado.fact_valor_ganado_periodo
+source_table: bronze.sap_bw.zpsrepl1_002_sf_fact_valor_ganado_periodo
+pk_cols:
+- grafo_id
+- operacion_id
+- suboperacion_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: fact
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  zbwpsosub_0_activity_level01_member_name: operacion_id
+  col_0_plant_level01_member_name: planta_id
+  col_0_currency_level01_member_name: moneda
+  col_0_me_ps_vers_level01_member_name: version_simulacion
+  zps_cont_level01_member_name: control
+  zbwpsosub_0_acty_elemt_level01_member_name: suboperacion_id
+  zbwpsosub_0_ps_obj_level01_member_name: tipo_objeto_id
+  zbwpsosub_0_wbs_elemt_level01_member_name: pep_id
+  col_0_calyear_level01_member_name: year
+  col_0_calmonth_level01_member_name: year_month
+  col_0_workcenter_0_costcenter_level01_member_name: centro_costo_id
+  col_0_costelmnt_level01_member_name: cost_element_id
+  zbwpsosub_0_network_level01_member_name: grafo_id
+  zbwpsosub_0_project_level01_member_name: proyecto_id
+  col_0_wbs_elemt_level01_member_name: pep_0_id
+  col_0_workcenter_level01_member_name: puesto_trabajo_id
+  zbwpsccon_level01_member_name: clave_control_id
+  measures_bsrya2_gzywo7_fudu3_cacnnn6_b: pv_lb
+  measures_bsrya2_gzywo7_fudu3_cacnubdf: eac_min
+  measures_bsrya2_gzywo7_fudu3_cacnocgj: ev
+  measures_bsrya2_gzywo7_fudu3_cacnp1_qr: ac
+  measures_bsrya2_gzywo7_fudu3_cacnpr0_z: pv_oper
+  measures_bsrya2_gzywo7_fudu3_cacnuhoz: eac_max
+  measures_bsrya2_gzywo7_fudu3_cacnq3_o3: bac_oper
+  measures_bsrya2_gzywo7_fudu3_cacnqgb7: porcentaje_avance
+  measures_bsrya2_gzywo7_fudu3_cacnqmmr: porcentaje_avance_plan
+  measures_bsrya2_gzywo7_fudu3_cacnqsyb: bac_lb
+  measures_bsrya2_gzywo7_fudu3_cacnr5_lf: lb
+  measures_bsrya2_gzywo7_fudu3_cacnrbwz: cpi_1
+  col_0_co_area_level01_member_name: area_control
+  measures_bsrya2_gzywo7_fudu3_cacnri8_j: cpi_var
+  measures_bsrya2_gzywo7_fudu3_cacns177: cpi_2
+  measures_bsrya2_gzywo7_fudu3_cacns7_ir: cv
+  measures_bsrya2_gzywo7_fudu3_cacnsdub: spi
+  measures_bsrya2_gzywo7_fudu3_cacnsk5_v: spi_var
+  measures_bsrya2_gzywo7_fudu3_cacnuo0_j: fecha_inicio_temprana
+  measures_bsrya2_gzywo7_fudu3_cacnuuc3: fecha_fin_temprana
+  measures_bsrya2_gzywo7_fudu3_cacnt34_j: sv
+  measures_bsrya2_gzywo7_fudu3_cacnt9_g3: sv_var
+  measures_bsrya2_gzywo7_fudu3_cacntyqb: eac_2
+  measures_bsrya2_gzywo7_fudu3_cacnu51_v: eac_prob
+cast_map:
+  pv_lb: double
+  eac_min: double
+  ev: double
+  ac: double
+  pv_oper: double
+  eac_max: double
+  bac_oper: double
+  porcentaje_avance: double
+  porcentaje_avance_plan: double
+  bac_lb: double
+  lb: double
+  cpi_1: double
+  cpi_var: double
+  cpi_2: double
+  cv: double
+  spi: double
+  spi_var: double
+  sv: double
+  sv_var: double
+  eac_2: double
+  eac_prob: double
+  fecha_inicio_temprana:
+    type: date
+    format: ddMMyyyy
+    pad_left: 8
+  fecha_fin_temprana:
+    type: date
+    format: ddMMyyyy
+    pad_left: 8
+dq_rules:
+  not_null:
+  - grafo_id
+  - operacion_id
+  - suboperacion_id
+  - year_month
+schedule_groups:
+- 'daily_05_15'

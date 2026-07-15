@@ -1,0 +1,7 @@
+entities:
+- factiva_code: '203494679'
+  entity_name: Marc Murtra MBA
+  risk_level: Medium
+- factiva_code: '274677504'
+  entity_name: Marc Murtra Millar
+  risk_level: Medium

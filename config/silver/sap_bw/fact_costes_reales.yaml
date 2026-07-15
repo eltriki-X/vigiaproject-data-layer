@@ -1,0 +1,82 @@
+target_table: silver.valor_ganado_costes_reales.fact_costes_reales
+source_table: bronze.sap_bw.zpsrepl1_021_sf_fact_costes_reales
+pk_cols:
+- suboperacion_id
+- grafo_id
+- pep_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: fact
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  col_0_calmonth_level01_member_name: year_month
+  col_0_calyear_level01_member_name: year
+  col_0_co_area_level01_member_name: area_control
+  col_0_costelmnt_level01_member_name: cost_element_id
+  col_0_currency_level01_member_name: moneda
+  col_0_fiscvarnt_level01_member_name: fiscal_year_variant_id
+  col_0_me_ps_vers_level01_member_name: version_simulacion
+  col_0_plant_level01_member_name: planta_id
+  col_0_version_level01_member_name: version
+  col_0_workcenter_0_costcenter_level01_member_name: centro_costo_id
+  col_0_workcenter_level01_member_name: puesto_trabajo_id
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_m1_xd: pv_lb
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_mr7_l: ev
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_nght: ac
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_o5_s1: pv_oper
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_oif5: bac_oper
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_ov29: avance
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_p1_dt: avance_plan
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_p7_pd: bac_lb
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_pqo1: cpi
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_qfy9: cv
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_qsld: spi
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_rhvl: sv
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_sdhd: eac_2
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_sjsx: eac_prob
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_sq4_h: eac_min
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_swg1: eac_max
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_t2_rl: inicio_temprano_lb
+  measures_3_zpz7_wmwt3_brxoqnpt2_x1_t935: fin_temprano_lb
+  zbwpsccon_level01_member_name: clave_control_id
+  zbwpsntws_level01_member_name: grafo_simulacion_id
+  zbwpsnwas_level01_member_name: operacion_simulacion_id
+  zbwpsosub_0_activity_level01_member_name: operacion_id
+  zbwpsosub_0_acty_elemt_level01_member_name: suboperacion_id
+  zbwpsosub_0_network_level01_member_name: grafo_id
+  zbwpsosub_0_project_level01_member_name: proyecto_id
+  zbwpsosub_0_ps_obj_level01_member_name: tipo_objeto_id
+  zbwpsosub_0_wbs_elemt_level01_member_name: pep_id
+  zbwpsosub_level01_member_name: zbwpsosub_id
+  zbwpsosub_zbwpsgosu_level01_member_name: zbwpsosub_zbwpsgosu
+  zbwpspros_level01_member_name: zbwpspros
+  zbwpswbss_level01_member_name: zbwpswbss_id
+  zps_cont_level01_member_name: control
+  zps_vincl_level01_member_name: vincl
+  zpslbsmi_level01_member_name: zpslbsmi
+cast_map:
+  pv_lb: double
+  ev: double
+  ac: double
+  pv_oper: double
+  bac_oper: double
+  avance: double
+  avance_plan: double
+  bac_lb: double
+  cpi: double
+  cv: double
+  spi: double
+  sv: double
+  eac_2: double
+  eac_prob: double
+  eac_min: double
+  eac_max: double
+dq_rules:
+  not_null:
+  - suboperacion_id
+  - grafo_id
+  - pep_id
+schedule_groups:
+- 'daily_05_15'

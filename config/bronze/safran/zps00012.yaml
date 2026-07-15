@@ -1,0 +1,9 @@
+target_table: bronze.safran.zps00012
+source_path: /Volumes/bronze/dl_config/landing/safran/fact/zps00012/
+file_format: csv
+checkpoint_name: bronze.safran.zps00012
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/safran/fact/zps00012/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/safran/fact/zps00012/
+active: false
+schedule_groups:
+- 'daily_04_15'

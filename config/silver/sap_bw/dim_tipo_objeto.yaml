@@ -1,0 +1,19 @@
+target_table: silver.valor_ganado_costes_reales.dim_tipo_objeto
+source_table: bronze.sap_bw.zpsrepl1_021_sf_md_zbwpsosub__0ps_obj
+pk_cols:
+- tipo_objeto_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  zbwpsosub_0_ps_obj_level01_member_name: tipo_objeto_id
+  zbwpsosub_0_ps_obj_level01_description: tipo_objeto_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - tipo_objeto_id
+schedule_groups:
+- 'daily_05_15'

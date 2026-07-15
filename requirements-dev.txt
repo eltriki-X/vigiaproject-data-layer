@@ -1,0 +1,7 @@
+# Dependencias exclusivas para desarrollo local (WSL) y testing en CI/CD (Azure DevOps)
+# Databricks Runtime ya incluye pyspark, delta-spark y pyyaml de forma nativa en Producción.
+
+pytest==8.0.0
+pyspark==3.5.0
+delta-spark==3.1.0
+pyyaml==6.0.1

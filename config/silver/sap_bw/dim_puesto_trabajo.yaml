@@ -1,0 +1,19 @@
+target_table: silver.planificacion_evms.dim_puesto_trabajo
+source_table: bronze.sap_bw.zps_ccc02_001_sf_md_0workcenter
+pk_cols:
+- puesto_trabajo_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  col_0_workcenter_level01_member_name: puesto_trabajo_id
+  col_0_workcenter_level01_description: puesto_trabajo_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - puesto_trabajo_id
+schedule_groups:
+- 'daily_05_15'

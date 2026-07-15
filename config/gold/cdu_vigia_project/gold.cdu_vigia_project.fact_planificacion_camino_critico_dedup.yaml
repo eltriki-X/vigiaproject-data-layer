@@ -1,0 +1,14 @@
+target_table: gold.cdu_vigia_project.fact_planificacion_camino_critico_dedup
+load_mode: overwrite
+pk_cols: []
+active: false
+cluster_cols: []
+description: null
+full_query_sql: |-
+  SELECT
+    f.avance_lb, f.descripcion, f.duracion_lb, f.duracion_real, f.duracion_safran, f.fecha_estimada_fin, f.fecha_estimada_fin_lb, f.fecha_estimada_inicio, f.fecha_estimada_inicio_lb, f.fecha_fin_real, f.fecha_inicio_real, f.grafo_simulacion_id, f.holgura_libre, f.holgura_total, f.operacion_simulacion_id, f.pep_id, f.planta_id, f.proyecto_id, f.puesto_trabajo_id, f.safran_id, f.secuencia_id, f.version_simulacion, d1.grafo_simulacion_descripcion, d2.operacion_simulacion_descripcion, d3.pep_descripcion, d4.planta_descripcion, d5.proyecto_descripcion, d6.puesto_trabajo_descripcion
+  FROM {{silver}}.planificacion.fact_camino_critico_dedup f
+  LEFT JOIN {{silver}}.planificacion.dim_grafo_simulacion d1 ON f.grafo_simulacion_id = d1.grafo_simulacion_id LEFT JOIN {{silver}}.planificacion.dim_operacion_simulacion d2 ON f.operacion_simulacion_id = d2.operacion_simulacion_id LEFT JOIN {{silver}}.planificacion.dim_pep d3 ON f.pep_id = d3.pep_id LEFT JOIN {{silver}}.planificacion.dim_planta d4 ON f.planta_id = d4.planta_id LEFT JOIN {{silver}}.planificacion.dim_proyecto d5 ON f.proyecto_id = d5.proyecto_id LEFT JOIN {{silver}}.planificacion.dim_puesto_trabajo d6 ON f.puesto_trabajo_id = d6.puesto_trabajo_id
+  WHERE 1 = 1
+schedule_groups:
+- daily_04_15

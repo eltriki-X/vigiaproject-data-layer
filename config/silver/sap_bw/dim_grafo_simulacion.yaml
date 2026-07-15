@@ -1,0 +1,19 @@
+target_table: silver.planificacion_evms.dim_grafo_simulacion
+source_table: bronze.sap_bw.zps_ccc02_001_sf_md_4zps_ccc02_zbwpsntws
+pk_cols:
+- grafo_simulacion_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  col_4_zps_ccc02_zbwpsntws_level01_member_name: grafo_simulacion_id
+  col_4_zps_ccc02_zbwpsntws_level01_description: grafo_simulacion_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - grafo_simulacion_id
+schedule_groups:
+- 'daily_05_15'

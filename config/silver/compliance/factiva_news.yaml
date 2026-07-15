@@ -1,0 +1,56 @@
+target_table: silver.compliance.factiva_news
+source_table: bronze.factiva.news_streams
+pk_cols: 'an'
+dedupe_order_expr: 'modification_datetime desc'
+table_type: 'fact'
+struct_column: 'data'
+active: true
+cluster_cols: []
+description: 'Factiva News Streams'
+rename_map:
+  attributes_an: an
+  attributes_document_type: document_type
+  attributes_action: action
+  attributes_source_code: source_code
+  attributes_source_name: source_name
+  attributes_publication_date: publication_date
+  attributes_publication_datetime: publication_datetime
+  attributes_modification_date: modification_date
+  attributes_modification_datetime: modification_datetime
+  attributes_ingestion_datetime: ingestion_datetime
+  attributes_title: title
+  attributes_snippet: snippet
+  attributes_body: body
+  attributes_art: art
+  attributes_credit: credit
+  attributes_byline: byline
+  attributes_language_code: language_code
+  attributes_copyright: copyright
+  attributes_dateline: dateline
+  attributes_region_of_origin: region_of_origin
+  attributes_publisher_name: publisher_name
+  attributes_section: section
+  attributes_word_count: word_count
+  attributes_company_codes: company_codes
+  attributes_subject_codes: subject_codes
+  attributes_region_codes: region_codes
+  attributes_industry_codes: industry_codes
+  attributes_person_codes: person_codes
+  attributes_currency_codes: currency_codes
+  attributes_market_index_codes: market_index_codes
+  attributes_company_codes_about: company_codes_about
+  attributes_company_codes_association: company_codes_association
+  attributes_company_codes_lineage: company_codes_lineage
+  attributes_company_codes_occur: company_codes_occur
+  attributes_company_codes_relevance: company_codes_relevance
+  attributes_company_codes_about_ticker_exchange: company_codes_about_ticker_exchange
+  attributes_company_codes_association_ticker_exchange: company_codes_association_ticker_exchange
+  attributes_company_codes_lineage_ticker_exchange: company_codes_lineage_ticker_exchange
+  attributes_company_codes_occur_ticker_exchange: company_codes_occur_ticker_exchange
+  attributes_company_codes_relevance_ticker_exchange: company_codes_relevance_ticker_exchange
+  attributes_company_codes_ticker_exchange: company_codes_ticker_exchange
+  attributes_availability_datetime: availability_datetime
+cast_map: {}
+dq_rules: null
+schedule_groups:
+- 'nrt_30_min'

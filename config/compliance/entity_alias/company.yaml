@@ -1,0 +1,279 @@
+entities:
+- alias_name: A.L.E. HEAVYLIFT IBERICA
+- alias_name: ABANCE INGENIERIA Y SVOS
+- alias_name: ACG CENTRO BAHIA
+- alias_name: ACHIQUES LIMPIEZA CONSTRUCIÓN Y VERTIDOS
+- alias_name: Aeronautica SDLE
+- alias_name: AICOX SOLUCIONES
+- alias_name: AINAIR
+- alias_name: AISLAMIENTOS SOAMAR
+- alias_name: ALPHA C2
+- alias_name: ALTRAN INNOVACION
+- alias_name: APISER 82
+- alias_name: ARMANDO CALERO E HIJOS
+- alias_name: ARNAVAL
+- alias_name: AVANZA TECNICAS INDUSTRIALES
+- alias_name: BOTEROS AMARRADO DEL NOROES
+- alias_name: CALSOMATU
+- alias_name: CALZONI
+- alias_name: CARPAS KEOPS
+- alias_name: CENTUM SOLUTIONS
+- alias_name: CLEMCO INTERNATIONAL
+- alias_name: CULMAR
+- alias_name: D. S. Marine
+- alias_name: DARR MARITIME SERVICES
+- alias_name: DIACEL GAS INSTALACIONES
+- alias_name: DISCOEL
+- alias_name: ECOHER INDUSTRIAL Y NAVAL
+- alias_name: ELECTRICIDAD ALYCAR
+- alias_name: ELECTROMAGNETIC 3 WORKS
+- alias_name: ELECTROSAM
+- alias_name: ELYMTEC ELECTROMECÁNICA
+- alias_name: EMPSE
+- alias_name: EMPSE GROUP
+- alias_name: ENODEST
+- alias_name: ENWESA
+- alias_name: EQUIPAMIENTOS SDAL
+- alias_name: EUROUTIL
+- alias_name: FABRICACIONES PARMA
+- alias_name: FLUIDMECANICA SUR
+- alias_name: FONCAFER
+- alias_name: FRIMARTE
+- alias_name: FRIZONIA
+- alias_name: GOPLAST COMERCIAL
+- alias_name: GRUAS GIL CADIZ
+- alias_name: HISPANO LUSA DE MAQUINARIA
+- alias_name: IBATECH TECNOLOGIA
+- alias_name: INDRA SISTEMAS DE SEGURIDAD
+- alias_name: INDUSTRIAS HIDRAULICAS ROSPA
+- alias_name: INFORMATICA CATRIAN
+- alias_name: INSTALACIONES Y MANTº. IMAFER
+- alias_name: INTEGRALIA ENERGIA INSTALACIONES
+- alias_name: Interiorismo Integral Andaluz
+- alias_name: ITM TESTING SPAIN
+- alias_name: JP.ALCARAZ ELECTRÓNICA
+- alias_name: KORUS SUMINISTROS ELECTRICOS
+- alias_name: MANPOWER BUSINES SOLUTIONS
+- alias_name: MANPOWER TEAM ETT
+- alias_name: MANT.INTEGRALES DE FERROL
+- alias_name: MANTENIMIENTO AYUDA A LA EXPLOTACION Y SERVICIOS
+- alias_name: MANTENIMIENTO MECANICO BOLEA
+- alias_name: MANTENIMIENTO Y SERVICIOS TECMAN
+- alias_name: Mantenimientos Integrales de Ferrol
+- alias_name: MARSUR SERV.INDUSTRIALES GADITANOS
+- alias_name: Marsur Servicios Industriales Gaditanos
+- alias_name: MATAGORDA SOLUTIONS
+- alias_name: MECANIZADOS AROCAM
+- alias_name: METALOX DE CARTAGENA
+- alias_name: MEYCAGESAL
+- alias_name: MONELEG
+- alias_name: MONTAJES HINESUR
+- alias_name: MONTAJES IPSUS
+- alias_name: NAVALSUR ELECTROMECANICA
+- alias_name: NEDERMAN IBERICA
+- alias_name: NORINVER MONTAJES E INGENIERIA
+- alias_name: PARAMETRIC TECHNOLOGY ESPAÑA
+- alias_name: PRIMARY NET
+- alias_name: PROYFE
+- alias_name: PRYSMIAN SPAIN
+- alias_name: PYMAR
+- alias_name: RECOSOL SOLINO SANCHEZ
+- alias_name: REFRIGERACION GUILLEN
+- alias_name: REPARACIONES MECAMANSOL
+- alias_name: Reparaciones Navales Francisco Sanchez
+- alias_name: S.E.DE CARBUROS METALICOS
+- alias_name: SANCHEZ SUR
+- alias_name: SAP España
+- alias_name: SEA MASTER ENGINEERING
+- alias_name: SEALIFE 222
+- alias_name: SERFRIMEC
+- alias_name: SERTRAIN
+- alias_name: SKYLIFE ENGINEERING
+- alias_name: SUMINDUSTRIA M.A. MONTERO
+- alias_name: SUMINISTROS Y MANTENIMIENTO INDUSTRIAL SUR
+- alias_name: SUNITEC HISPANIA
+- alias_name: SUPSONIK
+- alias_name: SURIFNO CADIZ
+- alias_name: TALLERES MECANICOS CODESAL
+- alias_name: TECHNO PRO HISPANIA
+- alias_name: TINCASUR SUR
+- alias_name: TRANS-GRUAS GIPEAN
+- alias_name: TRESIMA LIMPIEZAS INDUSTRIALES
+- alias_name: UTE INNOMARITIME
+- alias_name: VAN SERVICIOS MÚLTIPLES
+- alias_name: WARTSILA IBERICA
+- alias_name: ABANCE Ingeniería y Servicios
+- alias_name: ABRAKE
+- alias_name: ACHIQUES LIMPIEZA CONSTR Y VERT
+- alias_name: ACTANIS S.A
+- alias_name: AIRMAT PUERTO REAL
+- alias_name: AKZA TECHNOLOGIES
+- alias_name: AL BISHER GENERAL TRADING & CONTRACTING COMPANY
+- alias_name: ALCANDARA CONSULTANTS
+- alias_name: ALPHA C2 (AICOX SOLUCIONES)
+- alias_name: ALQUILERES LA BARROSA
+- alias_name: AMAN MANAGEMENT
+- alias_name: AMARRADORES DEL PUERTO Y RIA DE FER
+- alias_name: ARCELORMITTAL PROJECTS EUROPE
+- alias_name: ARIES INDUSTRIAL Y NAVAL
+- alias_name: ARTIFICIAL AEROSP.& DEF. ENGINEERIN
+- alias_name: ASESORIA SERV.DE ING.Y GESTION MED.
+- alias_name: ASISYARD S.L
+- alias_name: ASUNEDU S.A
+- alias_name: ATOMIZA CORROSION COATING
+- alias_name: AVANZAMENTO ENGINEERING
+- alias_name: Applied Intelligence Analytics
+- alias_name: Arisnova
+- alias_name: Arsenales Técnico-Dimensionales del
+- alias_name: Augmented Reality Software
+- alias_name: BALE DEFENCE ENGINEERING SYSTEMS
+- alias_name: BMT DEFENCE AND SECURITY UK
+- alias_name: BOS Power
+- alias_name: BULBO S.L
+- alias_name: BUQUELAND EMP.EUR. ING. CALIDAD
+- alias_name: BUSINESS INNOVATION CONSULTING
+- alias_name: CAMAR INDUSTRIAL
+- alias_name: CAMESOL SDAD. COOPER. ANDALUZA
+- alias_name: CARPINTERIA N.S. LOURDES
+- alias_name: CARTAGO MARPOL
+- alias_name: CAYMSA PREPARACION Y TRATAMIENTO DE
+- alias_name: COGALSO FERROLTERRA
+- alias_name: COMPUTERS & COMMUNICATIONS AEROMARI
+- alias_name: COTRAYN
+- alias_name: CUARTEL GENERAL DE LA ARMADA
+- alias_name: Centro Tecnológico Naval y del Mar
+- alias_name: Century Global Marine
+- alias_name: Cmax Communications
+- alias_name: Cyprus Research and Innovation Center
+- alias_name: DE ALBA SUR CONST&MET
+- alias_name: DIAZ CUBERO
+- alias_name: DISTRIBUC. RICARDO ORTIZ
+- alias_name: DIVERSHIP
+- alias_name: DRY DOCK LOGISTICS EUROPE
+- alias_name: Dama Group
+- alias_name: Damen Marine Components Netherlands
+- alias_name: Das photonics
+- alias_name: Ditrel Industrial
+- alias_name: EAST-WEST CONNECTION
+- alias_name: EF Education First
+- alias_name: EIMTRADE
+- alias_name: EMERGYA INGENIERIA
+- alias_name: ENTRACO SYSTEMS SOLUTION
+- alias_name: ESERGUI DISTESER
+- alias_name: EURL SOLUTECHNIQUE
+- alias_name: Econward Tech
+- alias_name: Encompass Marine
+- alias_name: Engine Partners
+- alias_name: Etme Peppas Kai Synergates EE
+- alias_name: Expal Systems
+- alias_name: FRIZONIA REFRIGERACIÓN CLIMATIZACIÓN
+- alias_name: Firepower Defense Contractors
+- alias_name: Foundation of Research and Technology - Hellas
+- alias_name: GADITANA DE CHORRO Y LIMPIEZA
+- alias_name: GAM ESPAÑA
+- alias_name: GRIFFIN MARINE SERVICES
+- alias_name: HI Iberia Ingenieria y Proyectos
+- alias_name: HOLLAND DIESEL
+- alias_name: HiFraser
+- alias_name: I.F.E.N.-ING.AMEDEO LIA
+- alias_name: INFRAESTRUCTURAS AEROPORTUARIAS
+- alias_name: INSTA ILS Ltd e INSTA DEFSEC Ltd.
+- alias_name: INSTALACIONES Y MANTENIMIENTOS IMAFER
+- alias_name: INTEGRALIA
+- alias_name: Imasa Technologies SL (IMATECH)
+- alias_name: Infrastrata PLC
+- alias_name: International Maritime Agencies
+- alias_name: Interyards
+- alias_name: JAIME MONGE ACUÑA
+- alias_name: JUAN RAMIREZ GUERRA
+- alias_name: K-Marine CO
+- alias_name: KAEFER SERVICIOS INDUSTRIALES
+- alias_name: KELVION MACHINE COOLING SYSTEMS
+- alias_name: KONECSNI CONSULTING
+- alias_name: KUSUM INTERNATIONAL
+- alias_name: LAM S.A.
+- alias_name: LIMPIEZAS VICTOR
+- alias_name: LINKE INFORMATION TECHNOLOGY
+- alias_name: Lürssen Defence
+- alias_name: M. BLANCO S.L.
+- alias_name: M.I.E. Services
+- alias_name: MAMMOET FRANCE
+- alias_name: MAN ENERGY SOLUTIONS AUSTRALIA
+- alias_name: MANPOWER BUSINESS SOLUTIONS
+- alias_name: MANPOWER TEAM ETT SAV
+- alias_name: MANT.AYUDA A LA EXPLOT.Y SERVICIOS
+- alias_name: MANUELA VAZQUEZ PENA
+- alias_name: MARTINBAHIA
+- alias_name: MECANIZADOS S.A
+- alias_name: MECANIZADOS SA INDMAMEC
+- alias_name: MELEGA
+- alias_name: METEC SARL
+- alias_name: MEYRIN
+- alias_name: MILETHOS
+- alias_name: MILTRADE TECHNOLOGIES
+- alias_name: MOTORSERVICE SPAARNESTAD
+- alias_name: Marine Marketing International Europa
+- alias_name: Mineks Internacional
+- alias_name: Multimedia Workshop
+- alias_name: NEXTER SYSTEMS
+- alias_name: National Maritime Academy
+- alias_name: Nervion Industries and Egineering and Services
+- alias_name: Netherlands Organisation for Applied Scientific Research (TNO)
+- alias_name: NorShip Agencies
+- alias_name: Norst West Marine
+- alias_name: ONBOARD MARINE
+- alias_name: OTRACOSA GLOBAL DE COMUNICACIÓN
+- alias_name: Ocean Ecostructures
+- alias_name: PROVEEDORES EXTRANJEROS MENORES
+- alias_name: PROYECTOS Y GESTIONES DEL NORTE
+- alias_name: Perseo Techworks
+- alias_name: Peter Gast Shipping
+- alias_name: Prolexia SARL
+- alias_name: REPARACIONES NAVALES DEL SUR
+- alias_name: ROYANA CORPORATION
+- alias_name: Repsol Hidrógeno
+- alias_name: Roestvrijstaal Montfoort
+- alias_name: S2M Consultancy
+- alias_name: SAAB Kockums AB
+- alias_name: SAFRAN SOFTWARE SOLUTIONS
+- alias_name: SAMI NAVANTIA Naval Industries
+- alias_name: SARENS
+- alias_name: SAYTEL INFORMATICA
+- alias_name: SERTEGO SERVICIOS
+- alias_name: SERVICIOS Y MANT ALCOMAR
+- alias_name: SERVO SHIP
+- alias_name: SHADBOLT GROUP
+- alias_name: SIASA COATING SOLUTIONS
+- alias_name: SISTEMAS DE CONTROL REMOTO S.L
+- alias_name: SOCIEDAD INDUSTRIAL DE APLIC
+- alias_name: SOFRACO ENGINEERING SYSTEMS
+- alias_name: SOOLOGIC TECHNOLOGICAL
+- alias_name: SUMINISTROS Y APLICACIONES INDUSTR
+- alias_name: SURCONTROL-STEIN
+- alias_name: Sener Aeroespacial
+- alias_name: Seya Maritime Agents
+- alias_name: Sinergia Racing Group
+- alias_name: Sistemas Misiles de España
+- alias_name: Stonefort Marine
+- alias_name: TECNICAS Y SERVICIOS INGENIERIA
+- alias_name: TECNOMECANIZADOS MORENO
+- alias_name: TELEFONICA SOLUCIONES
+- alias_name: THALES DMS FRANCE
+- alias_name: THALES SIX GTS France
+- alias_name: TOTAL LOGISTIC SERVICES
+- alias_name: TRANSPORTES BAHIA DE CADIZ
+- alias_name: TRESICE INGENIERIA Y CONTROL
+- alias_name: TRINOXX
+- alias_name: Techlam SAS
+- alias_name: Tenergy Global
+- alias_name: Thales Programas de Electrónica y Comunicaciones
+- alias_name: UCALSA-SERUNION
+- alias_name: UGL Operations and Maintenance
+- alias_name: UTE BEM & BOSCO
+- alias_name: UTE CCM BAHIA DE CADIZ
+- alias_name: UTE METALOX DE CARTAGENA E IRON
+- alias_name: UTE MUELLES PUERTO REAL
+- alias_name: Unmanned Teknologies Applications
+- alias_name: Uptech Sensing
+- alias_name: VIBRACHOC
+- alias_name: WELDMAIN SERVICIOS CALDERERIA

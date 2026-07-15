@@ -1,0 +1,41 @@
+resources:
+  jobs:
+    spokedata_nrt:
+      name: "[${bundle.target}] Spokedata Pipeline Near Real Time"
+      schedule:
+        quartz_cron_expression: "0 0/30 * * * ?"
+        timezone_id: Europe/Madrid
+      tasks:
+        - task_key: ingest_landing_to_bronze
+          max_retries: 2
+          min_retry_interval_millis: 60000
+          notebook_task:
+            notebook_path: ../src/engine/10_ingest_landing_to_bronze.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+              config_schema: ${var.config_schema}
+              schedule_group: "nrt_30_min"
+
+        - task_key: transform_bronze_to_silver
+          depends_on:
+            - task_key: ingest_landing_to_bronze
+          max_retries: 1
+          min_retry_interval_millis: 60000
+          notebook_task:
+            notebook_path: ../src/engine/20_transform_bronze_to_silver.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+              config_schema: ${var.config_schema}
+              schedule_group: "nrt_30_min"
+
+        - task_key: publish_silver_to_gold
+          depends_on:
+            - task_key: transform_bronze_to_silver
+          max_retries: 1
+          min_retry_interval_millis: 60000
+          notebook_task:
+            notebook_path: ../src/engine/30_publish_silver_to_gold.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+              config_schema: ${var.config_schema}
+              schedule_group: "nrt_30_min"

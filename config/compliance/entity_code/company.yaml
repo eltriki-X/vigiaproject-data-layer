@@ -1,0 +1,1213 @@
+entities:
+- factiva_code: AAISG
+  entity_name: AIS Aßmann Industrie Steckverbinder GmbH
+  risk_level: Medium
+- factiva_code: ABBIPR
+  entity_name: ABB S.A.
+  risk_level: Medium
+- factiva_code: ABGGST
+  entity_name: Segula Tecnologias España S.A.U.
+  risk_level: Medium
+- factiva_code: ACCANO
+  entity_name: Accenture As
+  risk_level: Medium
+- factiva_code: ACCEIC
+  entity_name: Accenture Inc
+  risk_level: Medium
+- factiva_code: ACCENS
+  entity_name: Accenture, S.L.
+  risk_level: Medium
+- factiva_code: ACCLLP
+  entity_name: Accenture Llp
+  risk_level: Medium
+- factiva_code: ACCLUS
+  entity_name: Accenture LLC
+  risk_level: Medium
+- factiva_code: ACCSBE
+  entity_name: Accenture
+  risk_level: Medium
+- factiva_code: ACLPD
+  entity_name: Advokatfirmaet Clp Da
+  risk_level: Medium
+- factiva_code: ACNTFR
+  entity_name: Accenture
+  risk_level: Medium
+- factiva_code: ACOPCS
+  entity_name: Atlas Copco Sociedad Anonima Española Unipersonal
+  risk_level: Medium
+- factiva_code: ADVKBH
+  entity_name: Advokatfirmaet Bahr As
+  risk_level: Medium
+- factiva_code: ADVOED
+  entity_name: Advokatfirmaet Elden Da
+  risk_level: Medium
+- factiva_code: AEMHIS
+  entity_name: Aema Hispanica Sl
+  risk_level: Medium
+- factiva_code: AESAD
+  entity_name: Advanced Electronic Systems AG
+  risk_level: Medium
+- factiva_code: AEXTDS
+  entity_name: Avanza Externalizacion De Servicios Sa
+  risk_level: Medium
+- factiva_code: AIRBSI
+  entity_name: Airbus S.A.S.
+  risk_level: Medium
+- factiva_code: ALALES
+  entity_name: Al Air Liquide Espana SA
+  risk_level: Medium
+- factiva_code: ALAVIS
+  entity_name: Alava Ingenieros Sa
+  risk_level: Medium
+- factiva_code: ALCOZ
+  entity_name: Alconza
+  risk_level: Medium
+- factiva_code: ALIYSS
+  entity_name: Thales España Grp Sau
+  risk_level: Medium
+- factiva_code: ALTENF
+  entity_name: Alten SA
+  risk_level: Medium
+- factiva_code: AMPER
+  entity_name: Amper SA
+  risk_level: Medium
+- factiva_code: ANDAC
+  entity_name: Accenture PLC
+  risk_level: Medium
+- factiva_code: ANSSL
+  entity_name: Accenture Federal Services LLC
+  risk_level: Medium
+- factiva_code: ANSYIB
+  entity_name: Ansys Iberia Sl
+  risk_level: Medium
+- factiva_code: APKNOR
+  entity_name: AP Kongsberg
+  risk_level: Medium
+- factiva_code: APPNCO
+  entity_name: Applus Norcontrol Colombia Limitada
+  risk_level: Medium
+- factiva_code: APPSTS
+  entity_name: Applus Services SA
+  risk_level: Medium
+- factiva_code: ARALRR
+  entity_name: Lloyds Register Group Limited
+  risk_level: Medium
+- factiva_code: ARFCIS
+  entity_name: Arcelormittal Commercial Spain Sl.
+  risk_level: Medium
+- factiva_code: ARVSLI
+  entity_name: Arval Service Lease Italia SpA
+  risk_level: Medium
+- factiva_code: ASMPTL
+  entity_name: Asp Ship Management Pty Ltd
+  risk_level: Medium
+- factiva_code: ASMSER
+  entity_name: Asian Marine Service PCL
+  risk_level: Medium
+- factiva_code: ATBRCS
+  entity_name: ATB Riva Calzoni SpA
+  risk_level: Medium
+- factiva_code: ATNCO
+  entity_name: Atlantico
+  risk_level: Medium
+- factiva_code: ATSEDT
+  entity_name: Adecco TT, S.A., Empresa De Trabajo Temporal
+  risk_level: Medium
+- factiva_code: AUSDEF
+  entity_name: Thales Australia Holdings Pty Ltd
+  risk_level: Medium
+- factiva_code: AVIOUI
+  entity_name: Avio Usa Inc.
+  risk_level: Medium
+- factiva_code: BAE
+  entity_name: BAE Systems PLC
+  risk_level: Medium
+- factiva_code: BBCCGR
+  entity_name: Babcock Group Limited
+  risk_level: Medium
+- factiva_code: BBCITL
+  entity_name: Babcock Integrated Technology Limited
+  risk_level: Medium
+- factiva_code: BDOCOS
+  entity_name: Seidor Consulting S.A.
+  risk_level: Medium
+- factiva_code: BIW
+  entity_name: General Dynamics Bath Iron Works
+  risk_level: Medium
+- factiva_code: BNTLYS
+  entity_name: Bentley Systems Inc
+  risk_level: Medium
+- factiva_code: BOIRXS
+  entity_name: Grupo Logistico Suardiaz Sl
+  risk_level: Medium
+- factiva_code: BSAUHL
+  entity_name: Bae Systems Australia Holdings Limited
+  risk_level: Medium
+- factiva_code: BSTEEL
+  entity_name: NLMK Indiana
+  risk_level: Medium
+- factiva_code: BURVER
+  entity_name: Bureau Veritas SA
+  risk_level: Medium
+- factiva_code: BURVES
+  entity_name: Bureau Veritas Iberia SAU
+  risk_level: Medium
+- factiva_code: BURVIL
+  entity_name: Bureau Veritas Inspection Limited
+  risk_level: Medium
+- factiva_code: BVHMD
+  entity_name: B.V. Holding Maatschappij Damen
+  risk_level: Medium
+- factiva_code: CAIFSP
+  entity_name: SegurCaixa Adeslas S.A. de Seguros y Reaseguros
+  risk_level: Medium
+- factiva_code: CCODA
+  entity_name: Coa Construcciones Occidental De Andalucia S.A.
+  risk_level: Medium
+- factiva_code: CECSIS
+  entity_name: Indra Sistemas SA
+  risk_level: Medium
+- factiva_code: CENAUA
+  entity_name: Segula Technologies Ab
+  risk_level: Medium
+- factiva_code: CEPSA
+  entity_name: Compania Espanola de Petroleos SA
+  risk_level: Medium
+- factiva_code: CIADAT
+  entity_name: CT Ingenieros Aeronauticos de Automocion e Industriales Holding SL
+  risk_level: Medium
+- factiva_code: CIYSS
+  entity_name: Cobra Instalaciones y Servicios S.A.
+  risk_level: Medium
+- factiva_code: CLBROL
+  entity_name: Clarkson Port Services Limited
+  risk_level: Medium
+- factiva_code: CLKSNA
+  entity_name: A Clarkson &amp; Co
+  risk_level: Medium
+- factiva_code: CLKSON
+  entity_name: Clarkson PLC
+  risk_level: Medium
+- factiva_code: CLRESS
+  entity_name: Clarkson Research Services Ltd
+  risk_level: Medium
+- factiva_code: CLRKSK
+  entity_name: Clarkson Co. Ltd.
+  risk_level: Medium
+- factiva_code: CLZNS
+  entity_name: Calzoni Srl
+  risk_level: Medium
+- factiva_code: COMTN
+  entity_name: Telefonica SA
+  risk_level: Medium
+- factiva_code: CONGEN
+  entity_name: Cigna Group
+  risk_level: Medium
+- factiva_code: CORRNI
+  entity_name: Nicolas Correa SA
+  risk_level: Medium
+- factiva_code: CORS
+  entity_name: Sociedad Estatal Correos y Telegrafos SA
+  risk_level: Medium
+- factiva_code: CRALTV
+  entity_name: Cordoba As
+  risk_level: Medium
+- factiva_code: CRCPER
+  entity_name: Seidor Consulting Peru S.A.C.
+  risk_level: Medium
+- factiva_code: CUIXOS
+  entity_name: Ingeteam Srl
+  risk_level: Medium
+- factiva_code: CUMZOV
+  entity_name: Acciona SA
+  risk_level: Medium
+- factiva_code: CURDES
+  entity_name: Construcciones Urdecon Sa
+  risk_level: Medium
+- factiva_code: DAMN
+  entity_name: Damen Shipyards Group
+  risk_level: Medium
+- factiva_code: DASTUS
+  entity_name: Seidor Tech Sa.
+  risk_level: Medium
+- factiva_code: DCNAUP
+  entity_name: Naval Group Australia Pty Limited
+  risk_level: Medium
+- factiva_code: DCNFRA
+  entity_name: Naval Group SA
+  risk_level: Medium
+- factiva_code: DCSA
+  entity_name: Dell Computer SA
+  risk_level: Medium
+- factiva_code: DECON
+  entity_name: Deloitte Consulting
+  risk_level: Medium
+- factiva_code: DETIDG
+  entity_name: Desarrollo Tecnicas Industriales De Galicia Sa
+  risk_level: Medium
+- factiva_code: DFRCC
+  entity_name: Nlmk Coating
+  risk_level: Medium
+- factiva_code: DFROIS
+  entity_name: Distribuciones Froiz SA
+  risk_level: Medium
+- factiva_code: DIRIF
+  entity_name: Ansys France
+  risk_level: Medium
+- factiva_code: DJPWWI
+  entity_name: Avio SpA
+  risk_level: Medium
+- factiva_code: DNV
+  entity_name: DNV AS
+  risk_level: Medium
+- factiva_code: DULLSS
+  entity_name: Nlmk Sales Europe
+  risk_level: Medium
+- factiva_code: DYMASI
+  entity_name: Resa Service Llc
+  risk_level: Medium
+- factiva_code: EADSNO
+  entity_name: Airbus Defence and Space Oy
+  risk_level: Medium
+- factiva_code: EEIENV
+  entity_name: Elinsa - Eletrotecnica Industrial E Naval Do Brasil Ltda
+  risk_level: Medium
+- factiva_code: EEUDIF
+  entity_name: QuEST Global Engineering Services GmbH
+  risk_level: Medium
+- factiva_code: EFLISS
+  entity_name: Eolos Floating Lidar Solutions Sl.
+  risk_level: Medium
+- factiva_code: EIYNS
+  entity_name: Electrotecnica Industrial Y Naval Sl
+  risk_level: Medium
+- factiva_code: ELCNOR
+  entity_name: Elecnor SA
+  risk_level: Medium
+- factiva_code: ELCRTI
+  entity_name: El Corte Ingles S.A.
+  risk_level: Medium
+- factiva_code: ELECRS
+  entity_name: Electro Rayma Sl
+  risk_level: Medium
+- factiva_code: ELESA
+  entity_name: Elecam Sa
+  risk_level: Medium
+- factiva_code: ELTASL
+  entity_name: Elta Systems Ltd
+  risk_level: Medium
+- factiva_code: EMETEL
+  entity_name: EMETEL
+  risk_level: Medium
+- factiva_code: ENESGL
+  entity_name: Energy Systems Group LLC
+  risk_level: Medium
+- factiva_code: ENHFRO
+  entity_name: Brunvoll As
+  risk_level: Medium
+- factiva_code: ENI
+  entity_name: ENI S.p.A.
+  risk_level: Medium
+- factiva_code: ENPL
+  entity_name: Repsol SA
+  risk_level: Medium
+- factiva_code: ENWEOS
+  entity_name: Enwesa Operaciones Sa Sme.
+  risk_level: Medium
+- factiva_code: ERESSA
+  entity_name: Euro Resa Sl
+  risk_level: Medium
+- factiva_code: ESGENS
+  entity_name: Esc Servicios Generales Sl
+  risk_level: Medium
+- factiva_code: ESMOD
+  entity_name: Spain Ministry of Defence
+  risk_level: Medium
+- factiva_code: EULENS
+  entity_name: Eulen S.A.
+  risk_level: Medium
+- factiva_code: EURCOP
+  entity_name: Airbus Helicopters S.A.
+  risk_level: Medium
+- factiva_code: EVLRNS
+  entity_name: Eurogruas Valeriano Sl
+  risk_level: Medium
+- factiva_code: EXMR
+  entity_name: Exmar NV
+  risk_level: Medium
+- factiva_code: EXMRSN
+  entity_name: Exmar Singapore Pte. Ltd.
+  risk_level: Medium
+- factiva_code: FACEIS
+  entity_name: Facet Filtration Iberica Sl
+  risk_level: Medium
+- factiva_code: FACETS
+  entity_name: Facet Srl
+  risk_level: Medium
+- factiva_code: FAGIOL
+  entity_name: Fagioli SpA
+  risk_level: Medium
+- factiva_code: FILTGP
+  entity_name: Filtration Group Corp
+  risk_level: Medium
+- factiva_code: FINCAN
+  entity_name: Fincantieri SpA
+  risk_level: Medium
+- factiva_code: FINSER
+  entity_name: Finanzauto y Servicios SA
+  risk_level: Medium
+- factiva_code: FISCHG
+  entity_name: Georg Fischer AG
+  risk_level: Medium
+- factiva_code: FJCEIS
+  entity_name: Fernandez Jove Comercial E Ingenieria S.L.
+  risk_level: Medium
+- factiva_code: FLUEIS
+  entity_name: Ansys Italia Srl
+  risk_level: Medium
+- factiva_code: FLUGFR
+  entity_name: Flughafen Friedrichshafen GmbH
+  risk_level: Medium
+- factiva_code: FLUUHL
+  entity_name: Ansys Uk Limited
+  risk_level: Medium
+- factiva_code: FNNZS
+  entity_name: Finanzauto, S.A.
+  risk_level: Medium
+- factiva_code: FNNZTF
+  entity_name: Finanzauto S A Bic
+  risk_level: Medium
+- factiva_code: FOGYCS
+  entity_name: Fonsan-Gestion Y Construccion Sl
+  risk_level: Medium
+- factiva_code: FOULEC
+  entity_name: Foure Lagadec
+  risk_level: Medium
+- factiva_code: FRGYCS
+  entity_name: Francisco Gomez Y Cia Sl
+  risk_level: Medium
+- factiva_code: FRHHGA
+  entity_name: Hoffmann Se
+  risk_level: Medium
+- factiva_code: FRVL
+  entity_name: Ferrovial SA
+  risk_level: Medium
+- factiva_code: FVLT
+  entity_name: The Foundry Visionmongers Ltd
+  risk_level: Medium
+- factiva_code: GABADS
+  entity_name: Gabadi Sl
+  risk_level: Medium
+- factiva_code: GARTNL
+  entity_name: Gartner Lee Ltd
+  risk_level: Medium
+- factiva_code: GARTUL
+  entity_name: Gartner UK Ltd
+  risk_level: Medium
+- factiva_code: GAUZIS
+  entity_name: Gauzon Iberica Sl
+  risk_level: Medium
+- factiva_code: GDALOS
+  entity_name: Grupo Daniel Alonso SL
+  risk_level: Medium
+- factiva_code: GEAV
+  entity_name: Ge Avio Srl
+  risk_level: Medium
+- factiva_code: GENDYM
+  entity_name: General Dynamics Corporation
+  risk_level: Medium
+- factiva_code: GFSCHG
+  entity_name: MWS Friedrichshafen GmbH
+  risk_level: Medium
+- factiva_code: GHDWVB
+  entity_name: Oldham Engineering Ltd
+  risk_level: Medium
+- factiva_code: GHESAS
+  entity_name: Ghenova Ingenieria Sl
+  risk_level: Medium
+- factiva_code: GHYDRS
+  entity_name: Gs Hydro Sa
+  risk_level: Medium
+- factiva_code: GIAT
+  entity_name: Nexter
+  risk_level: Medium
+- factiva_code: GINTL
+  entity_name: Babcock Marine &amp; Technology Holdings Limited
+  risk_level: Medium
+- factiva_code: GISMSG
+  entity_name: GISMA Steckverbinder GmbH
+  risk_level: Medium
+- factiva_code: GLIDCT
+  entity_name: Akzo Nobel Paints LLC
+  risk_level: Medium
+- factiva_code: GMVS
+  entity_name: Gmv Aerospace And Defence Sa
+  risk_level: Medium
+- factiva_code: GMVSP
+  entity_name: GMV Innovating Solutions S.L.
+  risk_level: Medium
+- factiva_code: GNCS
+  entity_name: Gas Natural Comercializadora S.A.
+  risk_level: Medium
+- factiva_code: GNELC
+  entity_name: GE Aerospace
+  risk_level: Medium
+- factiva_code: GRSCHN
+  entity_name: Georg Schünemann GmbH
+  risk_level: Medium
+- factiva_code: GRTG
+  entity_name: Gartner Inc
+  risk_level: Medium
+- factiva_code: GRTNES
+  entity_name: Gartner España Slu
+  risk_level: Medium
+- factiva_code: GSAEDG
+  entity_name: Rolls-Royce Solutions Willich GmbH
+  risk_level: Medium
+- factiva_code: GTSDIS
+  entity_name: Gtd Sistemas De Informacion Sau
+  risk_level: Medium
+- factiva_code: GYVEZD
+  entity_name: Syncrolift Inc
+  risk_level: Medium
+- factiva_code: HALHVL
+  entity_name: Hale Hamilton (Valves) Limited
+  risk_level: Medium
+- factiva_code: HDQWRP
+  entity_name: Hydro Srl
+  risk_level: Medium
+- factiva_code: HEIMTS
+  entity_name: Heller Iberica Machine Tools Sl
+  risk_level: Medium
+- factiva_code: HIQTS
+  entity_name: Hoffmann Iberia Quality Tools Sl
+  risk_level: Medium
+- factiva_code: HMFS
+  entity_name: Hierros Marcelino Franco Sa
+  risk_level: Medium
+- factiva_code: HMTHL
+  entity_name: Heller Machine Tools Holdings Limited
+  risk_level: Medium
+- factiva_code: HMTL
+  entity_name: Heller Machine Tools Limited
+  risk_level: Medium
+- factiva_code: HMTLP
+  entity_name: Heller Machine Tools L.P.
+  risk_level: Medium
+- factiva_code: HOFQTB
+  entity_name: Hoffmann Quality Tools B.V.
+  risk_level: Medium
+- factiva_code: HOQTUI
+  entity_name: Hoffmann Quality Tools Usa Inc.
+  risk_level: Medium
+- factiva_code: HPBREI
+  entity_name: Hepburn Engineering Inc
+  risk_level: Medium
+- factiva_code: HQTIPL
+  entity_name: Hoffmann Quality Tools India Private Limited
+  risk_level: Medium
+- factiva_code: HUQTL
+  entity_name: Hoffmann Uk Quality Tools Limited
+  risk_level: Medium
+- factiva_code: HYDRI
+  entity_name: Hydro Inc.
+  risk_level: Medium
+- factiva_code: HYTEC
+  entity_name: HYDRO TECH
+  risk_level: Medium
+- factiva_code: IBDURO
+  entity_name: Iberdrola SA
+  risk_level: Medium
+- factiva_code: IBEREN
+  entity_name: Iberdrola Renovables SA
+  risk_level: Medium
+- factiva_code: IBMGLO
+  entity_name: IBM Global Services
+  risk_level: Medium
+- factiva_code: IECING
+  entity_name: Informatica El Corte Ingles S A Sucursal Colombia
+  risk_level: Medium
+- factiva_code: IECIS
+  entity_name: Informatica El Corte Ingles S.A.
+  risk_level: Medium
+- factiva_code: IENEHS
+  entity_name: Ignis Energy Holdings Sl
+  risk_level: Medium
+- factiva_code: IGNENS
+  entity_name: Ignis Energia Sl.
+  risk_level: Medium
+- factiva_code: IHPS
+  entity_name: Industrias Hidraulicas Pardo Sl
+  risk_level: Medium
+- factiva_code: IIMYCS
+  entity_name: Imasa Ingenieria Y Proyectos Sa
+  risk_level: Medium
+- factiva_code: IINGIS
+  entity_name: Quest Global Engineering España Slu
+  risk_level: Medium
+- factiva_code: IJCLCG
+  entity_name: Noatum Autologistics Spain S.L.U.
+  risk_level: Medium
+- factiva_code: ILGGMB
+  entity_name: Ilsenburger Grobblech GmbH
+  risk_level: Medium
+- factiva_code: IMATPS
+  entity_name: Industrial Matricera Palentina Slu
+  risk_level: Medium
+- factiva_code: IMINL
+  entity_name: Norgren Ltd
+  risk_level: Medium
+- factiva_code: INDDAS
+  entity_name: Industrial De Acabados Sa
+  risk_level: Medium
+- factiva_code: INFERS
+  entity_name: Industrias Ferri Sa
+  risk_level: Medium
+- factiva_code: INGGMB
+  entity_name: ingeteam GmbH
+  risk_level: Medium
+- factiva_code: INGTMI
+  entity_name: Ingeteam Inc.
+  risk_level: Medium
+- factiva_code: INGTML
+  entity_name: Ingeteam Ltda
+  risk_level: Medium
+- factiva_code: IPOTSA
+  entity_name: Ingeteam Power Technology Sa
+  risk_level: Medium
+- factiva_code: ITEEMP
+  entity_name: Integracion Tecnologica Empresarial Sl.
+  risk_level: Medium
+- factiva_code: ITURRS
+  entity_name: ITURRI S.A.
+  risk_level: Medium
+- factiva_code: KDAAA
+  entity_name: Kongsberg Defence &amp; Aerospace As
+  risk_level: Medium
+- factiva_code: KFRIEG
+  entity_name: Klinikum Friedrichshafen GmbH
+  risk_level: Medium
+- factiva_code: KLBRY
+  entity_name: KELLER BRYANT
+  risk_level: Medium
+- factiva_code: KMARIA
+  entity_name: Kongsberg Maritime AS
+  risk_level: Medium
+- factiva_code: KOKM
+  entity_name: Kockums AB
+  risk_level: Medium
+- factiva_code: KOPSAP
+  entity_name: Kongsberg Defence Australia Pty Ltd
+  risk_level: Medium
+- factiva_code: LAGAIR
+  entity_name: Lagun Air SA
+  risk_level: Medium
+- factiva_code: LCKHED
+  entity_name: Lockheed Martin Corporation
+  risk_level: Medium
+- factiva_code: LCKMGI
+  entity_name: Lockheed Martin Global Inc.
+  risk_level: Medium
+- factiva_code: LGATCS
+  entity_name: Lgai Technological Center Sa
+  risk_level: Medium
+- factiva_code: LLYDRA
+  entity_name: Lloyds Register Asia
+  risk_level: Medium
+- factiva_code: LMTOOS
+  entity_name: Lagun Machine Tools Sl
+  risk_level: Medium
+- factiva_code: LNDE
+  entity_name: Linde PLC
+  risk_level: Medium
+- factiva_code: LNDGS
+  entity_name: Linde Gas SA
+  risk_level: Medium
+- factiva_code: LREGAH
+  entity_name: Lloyds Register Asia
+  risk_level: Medium
+- factiva_code: LREMEA
+  entity_name: Lloyds Register Emea
+  risk_level: Medium
+- factiva_code: LRGETL
+  entity_name: Lloyds Register Emea Trustees Limited
+  risk_level: Medium
+- factiva_code: LRGSTA
+  entity_name: Lloyds Register Asia
+  risk_level: Medium
+- factiva_code: LRSTBR
+  entity_name: Larsen &amp; Toubro Ltd
+  risk_level: Medium
+- factiva_code: LSUARS
+  entity_name: Logistica Suardiaz Sl
+  risk_level: Medium
+- factiva_code: LUCINV
+  entity_name: Luciad NV
+  risk_level: Medium
+- factiva_code: LUMBGA
+  entity_name: Luerssen Maritime Beteiligungen Gmbh &amp; Co Kg
+  risk_level: Medium
+- factiva_code: LYDZKJ
+  entity_name: Advokatfirmaet Bull As
+  risk_level: Medium
+- factiva_code: LYHVNW
+  entity_name: Clarkson Coatings Limited
+  risk_level: Medium
+- factiva_code: MAHLNG
+  entity_name: Filtration Group GmbH
+  risk_level: Medium
+- factiva_code: MAN
+  entity_name: MAN SE
+  risk_level: Medium
+- factiva_code: MATBAE
+  entity_name: MBDA Holdings SAS
+  risk_level: Medium
+- factiva_code: MATSU
+  entity_name: Panasonic Holdings Corporation
+  risk_level: Medium
+- factiva_code: MBDAF
+  entity_name: MBDA France
+  risk_level: Medium
+- factiva_code: MCACIA
+  entity_name: Mckinsey &amp; Company Inc. Austria
+  risk_level: Medium
+- factiva_code: MCANCA
+  entity_name: Mckinsey &amp; Company Service Ab
+  risk_level: Medium
+- factiva_code: MCKACS
+  entity_name: Mckinsey &amp; Company S.L.
+  risk_level: Medium
+- factiva_code: MCKAND
+  entity_name: McKinsey &amp; Company, Inc.
+  risk_level: Medium
+- factiva_code: MCKI
+  entity_name: McKinsey and Company Inc
+  risk_level: Medium
+- factiva_code: MECABS
+  entity_name: Mecanicas Bolea Sa
+  risk_level: Medium
+- factiva_code: MECESS
+  entity_name: Escribano Mechanical and Engineering SLU
+  risk_level: Medium
+- factiva_code: MESSFG
+  entity_name: MESSE FRIEDRICHSHAFEN GmbH
+  risk_level: Medium
+- factiva_code: MHERJS
+  entity_name: Metalmecanicas Herjimar Sl
+  risk_level: Medium
+- factiva_code: MHLIFS
+  entity_name: Filtration Group Srl
+  risk_level: Medium
+- factiva_code: MIDSSS
+  entity_name: Mss Seidor Sl
+  risk_level: Medium
+- factiva_code: MIPYE
+  entity_name: Rolls-Royce Solutions Iberica Sl.
+  risk_level: Medium
+- factiva_code: MIQLL
+  entity_name: Noatum Logistics Usa Llc
+  risk_level: Medium
+- factiva_code: MIQUL
+  entity_name: Noatum Logistics Uk Limited
+  risk_level: Medium
+- factiva_code: MNCBDF
+  entity_name: Moncobra Denmark Filial Af Moncobra S.A. Spanien
+  risk_level: Medium
+- factiva_code: MNNSMG
+  entity_name: Salzgitter Mannesmann Grobblech GmbH
+  risk_level: Medium
+- factiva_code: MONCES
+  entity_name: Montajes Cambel Europa Sa
+  risk_level: Medium
+- factiva_code: MONCOS
+  entity_name: Moncobra SA
+  risk_level: Medium
+- factiva_code: MSCON
+  entity_name: MASTER CONTROL INC
+  risk_level: Medium
+- factiva_code: MSNVLS
+  entity_name: Maessa Naval Sl.
+  risk_level: Medium
+- factiva_code: MTU
+  entity_name: MTU Aero Engines AG
+  risk_level: Medium
+- factiva_code: MTUBAS
+  entity_name: Montajes Tubacer Sl
+  risk_level: Medium
+- factiva_code: MTUFG
+  entity_name: MTU Friedrichshafen GmbH
+  risk_level: Medium
+- factiva_code: MTUFGM
+  entity_name: Rolls-Royce Solutions Gmbh
+  risk_level: Medium
+- factiva_code: MTUJCL
+  entity_name: Rolls-Royce Solutions Japan Co. Ltd.
+  risk_level: Medium
+- factiva_code: MURIML
+  entity_name: Edgen Murray Europe Ltd
+  risk_level: Medium
+- factiva_code: MVNEC
+  entity_name: Maven Engineering Corporation
+  risk_level: Medium
+- factiva_code: NAVSP
+  entity_name: Navantia, S.A.
+  risk_level: Medium
+- factiva_code: NIA
+  entity_name: Airbus SE
+  risk_level: Medium
+- factiva_code: NLMPBS
+  entity_name: Nlmk Plate Baltic Sia
+  risk_level: Medium
+- factiva_code: NMNDLA
+  entity_name: Brunvoll Holding As
+  risk_level: Medium
+- factiva_code: NORDEF
+  entity_name: Kongsberg Gruppen ASA
+  risk_level: Medium
+- factiva_code: NORSPN
+  entity_name: Kongsberg Norspace AS
+  risk_level: Medium
+- factiva_code: NOSADC
+  entity_name: BAE Systems Norfolk Ship Repair Inc
+  risk_level: Medium
+- factiva_code: NPSLSS
+  entity_name: Nlmk Plate Sales
+  risk_level: Medium
+- factiva_code: NTMLGS
+  entity_name: Noatum Logistics S.L.U.
+  risk_level: Medium
+- factiva_code: NTSC
+  entity_name: National Technical Systems Inc
+  risk_level: Medium
+- factiva_code: NVNASP
+  entity_name: Navantia Australia Pty Ltd
+  risk_level: Medium
+- factiva_code: NVNULM
+  entity_name: Navantia Uk Ltd.
+  risk_level: Medium
+- factiva_code: OCAASU
+  entity_name: Oldham Care And Support Ltd
+  risk_level: Medium
+- factiva_code: ODEMTA
+  entity_name: Odense Maritime Technology A/S
+  risk_level: Medium
+- factiva_code: OLDEST
+  entity_name: Oldham Estates
+  risk_level: Medium
+- factiva_code: OLDHMC
+  entity_name: Oldham Council
+  risk_level: Medium
+- factiva_code: OLDHMS
+  entity_name: Oldham Seals Ltd.
+  risk_level: Medium
+- factiva_code: OLDSEG
+  entity_name: Oldham Seals Group Limited
+  risk_level: Medium
+- factiva_code: ONEXC
+  entity_name: Onex Corp
+  risk_level: Medium
+- factiva_code: ONEXHS
+  entity_name: Onex Technology Systems &amp; Business Solutions Sa
+  risk_level: Medium
+- factiva_code: OTWOUL
+  entity_name: Telefonica UK Limited
+  risk_level: Medium
+- factiva_code: PAVECS
+  entity_name: Pavasal Empresa Constructora S.A.U.
+  risk_level: Medium
+- factiva_code: PFULBW
+  entity_name: Grupo Lantania SA
+  risk_level: Medium
+- factiva_code: PIYMS
+  entity_name: Pine Instalaciones Y Montajes Sa
+  risk_level: Medium
+- factiva_code: PLELAW
+  entity_name: Plexus
+  risk_level: Medium
+- factiva_code: PMMEK
+  entity_name: Pemamek Oy
+  risk_level: Medium
+- factiva_code: PROESS
+  entity_name: Pro Electronica Sur Sa
+  risk_level: Medium
+- factiva_code: PRSGR
+  entity_name: Prosegur Compania de Seguridad SA
+  risk_level: Medium
+- factiva_code: PTOPFS
+  entity_name: Perez Torres Maritima Sl
+  risk_level: Medium
+- factiva_code: PTRFCL
+  entity_name: Petrofac Limited
+  risk_level: Medium
+- factiva_code: PVVUDF
+  entity_name: Lantania Aguas Sl
+  risk_level: Medium
+- factiva_code: PYMASD
+  entity_name: Pequeños Y Medianos Astilleros Sociedad De Reconversion Sa
+  risk_level: Medium
+- factiva_code: QGESP
+  entity_name: Quest Global Engineering Services Private Limited
+  risk_level: Medium
+- factiva_code: QITLS
+  entity_name: Quest Global Engineering Srl
+  risk_level: Medium
+- factiva_code: QUEGAL
+  entity_name: Queiroz Galvao S.A.
+  risk_level: Medium
+- factiva_code: QUEGEL
+  entity_name: Quest Global Engineering Limited
+  risk_level: Medium
+- factiva_code: RAYAPL
+  entity_name: Raytheon Australia Pty Ltd
+  risk_level: Medium
+- factiva_code: RAYTHN
+  entity_name: Raytheon Company
+  risk_level: Medium
+- factiva_code: RDESP
+  entity_name: Redeia Corp. S.A.
+  risk_level: Medium
+- factiva_code: RDNOSA
+  entity_name: Remolcadores Del Noroeste Sa
+  risk_level: Medium
+- factiva_code: RENTMS
+  entity_name: Renta De Maquinaria Sl
+  risk_level: Medium
+- factiva_code: REPSPS
+  entity_name: Repsol Petroleo S.A.
+  risk_level: Medium
+- factiva_code: RFARS
+  entity_name: Hemisphere Coating Services Sl.
+  risk_level: Medium
+- factiva_code: RGNS
+  entity_name: Reparaciones Generales Navales Sa
+  risk_level: Medium
+- factiva_code: RJRYRB
+  entity_name: Fieldmade As
+  risk_level: Medium
+- factiva_code: RMETL
+  entity_name: Rheinmetall AG
+  risk_level: Medium
+- factiva_code: RMLNT
+  entity_name: Remolcadores Nosa Terra SA
+  risk_level: Medium
+- factiva_code: RNKAMM
+  entity_name: Renk America Marine &amp; Industry Llc
+  risk_level: Medium
+- factiva_code: RNKAMR
+  entity_name: Renk America Llc
+  risk_level: Medium
+- factiva_code: RNKGMN
+  entity_name: Renk Gmbh
+  risk_level: Medium
+- factiva_code: ROLLRA
+  entity_name: Rolls-Royce AB
+  risk_level: Medium
+- factiva_code: RPBBLI
+  entity_name: Segretariato Generale Della Presidenza Della Repubblica
+  risk_level: Medium
+- factiva_code: RROYIL
+  entity_name: Rolls-Royce India Ltd
+  risk_level: Medium
+- factiva_code: RRYCE
+  entity_name: Rolls-Royce Holdings PLC
+  risk_level: Medium
+- factiva_code: RSAVIO
+  entity_name: R.S. Avio Srl
+  risk_level: Medium
+- factiva_code: RSESAB
+  entity_name: Resa
+  risk_level: Medium
+- factiva_code: RTESSG
+  entity_name: RENK Test System GmbH
+  risk_level: Medium
+- factiva_code: SAAB
+  entity_name: Saab AB
+  risk_level: Medium
+- factiva_code: SAAFRA
+  entity_name: Hemisphere Coating Services
+  risk_level: Medium
+- factiva_code: SAGAUI
+  entity_name: Sage Automation Inc.
+  risk_level: Medium
+- factiva_code: SAIPM
+  entity_name: Saipem SpA
+  risk_level: Medium
+- factiva_code: SAJP
+  entity_name: J.P. Sauer &amp; Sohn Maschinenbau GmbH
+  risk_level: Medium
+- factiva_code: SAPWA
+  entity_name: SAP SE
+  risk_level: Medium
+- factiva_code: SATMSP
+  entity_name: Sage Automation Pty Ltd
+  risk_level: Medium
+- factiva_code: SBDEEC
+  entity_name: Foure Lagadec Brest
+  risk_level: Medium
+- factiva_code: SBMLAP
+  entity_name: Sab Australia Pty Ltd
+  risk_level: Medium
+- factiva_code: SCAMEA
+  entity_name: Brunvoll Mar-El As
+  risk_level: Medium
+- factiva_code: SDACB
+  entity_name: Smst Designers &amp; Constructors B.V.
+  risk_level: Medium
+- factiva_code: SDEQSE
+  entity_name: Renk France
+  risk_level: Medium
+- factiva_code: SDRCNS
+  entity_name: Seidor Consulting Sl
+  risk_level: Medium
+- factiva_code: SEAPL
+  entity_name: SEAPLACE
+  risk_level: Medium
+- factiva_code: SECHYD
+  entity_name: Sc Hydro Pty Ltd
+  risk_level: Medium
+- factiva_code: SEDAFS
+  entity_name: Sociedad Espanola de Aguas Filtradas SA
+  risk_level: Medium
+- factiva_code: SEDMS
+  entity_name: Sistemas Especiales De Metalizacion Sa
+  risk_level: Medium
+- factiva_code: SEESPS
+  entity_name: Schneider Electric Espana S.A.
+  risk_level: Medium
+- factiva_code: SEGTEC
+  entity_name: Segula Technologies
+  risk_level: Medium
+- factiva_code: SEIDLM
+  entity_name: Servicios Industriales De La Marina S.A.
+  risk_level: Medium
+- factiva_code: SEIDOS
+  entity_name: Seidor Sa
+  risk_level: Medium
+- factiva_code: SENTEC
+  entity_name: SENER Ingenieria y Sistemas S.A.
+  risk_level: Medium
+- factiva_code: SEPDES
+  entity_name: Sepi Desarrollo Empresarial Sa Sme.
+  risk_level: Medium
+- factiva_code: SESUBM
+  entity_name: Sociedad Anonima De Electronica Submarina S.M.E.
+  risk_level: Medium
+- factiva_code: SGNLGN
+  entity_name: Signalgenerix Limited
+  risk_level: Medium
+- factiva_code: SGSTS
+  entity_name: Sgs Tecnos Sa
+  risk_level: Medium
+- factiva_code: SHCGYV
+  entity_name: Construcciones Rascon Sl
+  risk_level: Medium
+- factiva_code: SHPTS
+  entity_name: SHIPCARE TECHNICAL SERVICES
+  risk_level: Medium
+- factiva_code: SIEMEL
+  entity_name: Siemens LLC
+  risk_level: Medium
+- factiva_code: SIEWPC
+  entity_name: Siemens Energy Inc.
+  risk_level: Medium
+- factiva_code: SIFAIT
+  entity_name: Leonardo S.p.A
+  risk_level: Medium
+- factiva_code: SLTCMJ
+  entity_name: Ingeteam
+  risk_level: Medium
+- factiva_code: SMNS
+  entity_name: Siemens AG
+  risk_level: Medium
+- factiva_code: SNLMKO
+  entity_name: Smt Nlmk Ooo
+  risk_level: Medium
+- factiva_code: SNRARN
+  entity_name: Sener Aeroespacial Sociedad Anonima.
+  risk_level: Medium
+- factiva_code: SOURFR
+  entity_name: Souriau Distribution
+  risk_level: Medium
+- factiva_code: SRSSPN
+  entity_name: Noatum Logistics Spain Sau
+  risk_level: Medium
+- factiva_code: SSEUR
+  entity_name: SHORT SEA EUROPE PLC
+  risk_level: Medium
+- factiva_code: SSINAV
+  entity_name: Sainsel Sistemas Navales Sa Sme
+  risk_level: Medium
+- factiva_code: SSPAS
+  entity_name: Siemens S.A.S
+  risk_level: Medium
+- factiva_code: STMRIN
+  entity_name: Stichting Maritiem Research Instituut Nederland
+  risk_level: Medium
+- factiva_code: SUNSND
+  entity_name: Hamilton Sundstrand Corp
+  risk_level: Medium
+- factiva_code: SVOLDA
+  entity_name: Brunvoll Volda As
+  risk_level: Medium
+- factiva_code: SWASYS
+  entity_name: Ansys Inc
+  risk_level: Medium
+- factiva_code: TALLMO
+  entity_name: TALLERES Y MONTAJES DEL NERVION
+  risk_level: Medium
+- factiva_code: TCNBIT
+  entity_name: Tecnobit SL
+  risk_level: Medium
+- factiva_code: TECRND
+  entity_name: Tecnicas Reunidas SA
+  risk_level: Medium
+- factiva_code: TELDUI
+  entity_name: Telefonica USA Inc
+  risk_level: Medium
+- factiva_code: TERSYS
+  entity_name: TERRINGTON SYSTEMS
+  risk_level: Medium
+- factiva_code: TETBGS
+  entity_name: Bigas Grup Sl
+  risk_level: Medium
+- factiva_code: THMCSF
+  entity_name: Thales SA
+  risk_level: Medium
+- factiva_code: THYSSN
+  entity_name: ThyssenKrupp AG
+  risk_level: Medium
+- factiva_code: TIDSS
+  entity_name: Telefonica Ingenieria de Seguridad SA
+  risk_level: Medium
+- factiva_code: TKHAPL
+  entity_name: Teekay Holdings Australia Pty Ltd
+  risk_level: Medium
+- factiva_code: TKYSP
+  entity_name: Teekay Corporation
+  risk_level: Medium
+- factiva_code: TLFIDS
+  entity_name: Telefónica Ingeniería De Seguridad Perú S.A.C.
+  risk_level: Medium
+- factiva_code: TMEGAI
+  entity_name: Kongsberg Inc
+  risk_level: Medium
+- factiva_code: TPLEXS
+  entity_name: Tecnologias Plexus Sl
+  risk_level: Medium
+- factiva_code: TSCNDL
+  entity_name: Teekay Shipping (Canada) Ltd.
+  risk_level: Medium
+- factiva_code: TSHAPL
+  entity_name: Teekay Shipping (Australia) Pty Ltd
+  risk_level: Medium
+- factiva_code: TSLBER
+  entity_name: Teekay Services Limited
+  risk_level: Medium
+- factiva_code: TSOCIA
+  entity_name: Acuntia S.A.U.
+  risk_level: Medium
+- factiva_code: TTACAA
+  entity_name: Advokatfirmaet Foyen As
+  risk_level: Medium
+- factiva_code: TTDPAS
+  entity_name: FCC Ambito SA
+  risk_level: Medium
+- factiva_code: TTEAEC
+  entity_name: Tai-Tech Advanced Electronics Co. Ltd.
+  risk_level: Medium
+- factiva_code: TTSHSA
+  entity_name: Syncrolift As
+  risk_level: Medium
+- factiva_code: TUBCER
+  entity_name: Tubacero S.A. de C.V.
+  risk_level: Medium
+- factiva_code: TWLIMI
+  entity_name: TWI LTD
+  risk_level: Medium
+- factiva_code: UCADZ
+  entity_name: Universidad de Cádiz
+  risk_level: Medium
+- factiva_code: UCDC
+  entity_name: Universidad Catolica De Cordoba
+  risk_level: Medium
+- factiva_code: UDCRDB
+  entity_name: Universidad De Cordoba
+  risk_level: Medium
+- factiva_code: UEMFWK
+  entity_name: Naviris Spa
+  risk_level: Medium
+- factiva_code: UENLDD
+  entity_name: Lantania Sau
+  risk_level: Medium
+- factiva_code: UGSIS
+  entity_name: Siemens Industry Software Srl
+  risk_level: Medium
+- factiva_code: ULEOVL
+  entity_name: Mckinsey &amp; Co. Inc
+  risk_level: Medium
+- factiva_code: UNCORD
+  entity_name: Universidad de Córdoba
+  risk_level: Medium
+- factiva_code: UNDCOR
+  entity_name: Universidad Nacional De Cordoba
+  risk_level: Medium
+- factiva_code: UPDCRD
+  entity_name: Universidad Provincial De Cordoba
+  risk_level: Medium
+- factiva_code: UROVES
+  entity_name: Uro Vehiculos Especiales Sa
+  risk_level: Medium
+- factiva_code: USPES
+  entity_name: Quironsalud
+  risk_level: Medium
+- factiva_code: UTC
+  entity_name: RTX Corp.
+  risk_level: Medium
+- factiva_code: UVIGO
+  entity_name: Universidad de Vigo
+  risk_level: Medium
+- factiva_code: VANHAL
+  entity_name: VAN HALTEREN
+  risk_level: Medium
+- factiva_code: VAPSUD
+  entity_name: Grupo Suardiaz
+  risk_level: Medium
+- factiva_code: VASSAS
+  entity_name: Vapores Suardiaz Sur Atlantico Sl
+  risk_level: Medium
+- factiva_code: VCNY
+  entity_name: Vicinay Marine S.L.
+  risk_level: Medium
+- factiva_code: VITEL
+  entity_name: VITEL
+  risk_level: Medium
+- factiva_code: VOHUMM
+  entity_name: Saudi Arabian Military Industries
+  risk_level: Medium
+- factiva_code: VOITTL
+  entity_name: Voith Turbo Ltd
+  risk_level: Medium
+- factiva_code: VSTNCP
+  entity_name: Avio Corp
+  risk_level: Medium
+- factiva_code: VSUABS
+  entity_name: Vapores Suardiaz Mediterraneo Sa
+  risk_level: Medium
+- factiva_code: WPUQFQ
+  entity_name: Advokatfirmaet Selmer As
+  risk_level: Medium
+- factiva_code: XLINFW
+  entity_name: Hydro Spa
+  risk_level: Medium
+- factiva_code: YGPSEL
+  entity_name: Noatum Logistics Uk Holdings Limited
+  risk_level: Medium
+- factiva_code: YXCVB
+  entity_name: Hensoldt Holding Gmbh
+  risk_level: Medium
+- factiva_code: ZAHAF
+  entity_name: ZF Friedrichshafen AG
+  risk_level: Medium
+- factiva_code: ZAHREK
+  entity_name: Renk Group AG
+  risk_level: Medium

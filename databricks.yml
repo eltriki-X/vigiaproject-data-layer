@@ -1,0 +1,34 @@
+bundle:
+  name: spokedata_dbk
+
+variables:
+  catalog_ops:
+    description: "Catálogo de operaciones (ej: desa_ops, pre_ops, prod_ops)"
+    default: bronze
+  config_schema:
+    description: "Schema de configuración"
+    default: dl_config
+
+include:
+  - "resources/*.yml"
+
+targets:
+  desa:
+    mode: development
+    default: true
+    variables:
+      catalog_ops: desa_ops
+    workspace:
+      host: https://adb-7405605128463619.19.azuredatabricks.net
+
+  pre:
+    variables:
+      catalog_ops: pre_ops
+    workspace:
+      host: https://adb-7405617961849055.15.azuredatabricks.net
+
+  prod:
+    variables:
+      catalog_ops: prod_ops
+    workspace:
+      host: https://adb-7405616025941590.10.azuredatabricks.net

@@ -1,0 +1,9 @@
+target_table: bronze.risk_fileserver.extraccion_manual_predict
+source_path: /Volumes/bronze/dl_config/landing/risk_fileserver/extraccion_manual_predict/
+file_format: csv
+checkpoint_name: bronze.risk_fileserver.extraccion_manual_predict
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/risk_fileserver/extraccion_manual_predict/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/risk_fileserver/extraccion_manual_predict/
+active: false
+schedule_groups:
+- 'daily_04_15'

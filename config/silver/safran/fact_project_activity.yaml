@@ -1,0 +1,19 @@
+target_table: silver.planificacion.fact_project_activity
+source_table: bronze.safran.zps00012
+pk_cols:
+- project,activity_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: fact
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  f110_camino_cr_tico: camino_critico
+cast_map: {}
+dq_rules:
+  not_null:
+  - project
+  - activity_id
+schedule_groups:
+- 'daily_04_15'

@@ -1,0 +1,9 @@
+target_table: bronze.sap_bw.zpsrepl1_021_sf_md_0workcenter__0costcenter
+source_path: /Volumes/bronze/dl_config/landing/sap_bw/zpsrepl1_zpsrepl1_021_sf/master_data/0workcenter__0costcenter/
+file_format: csv
+checkpoint_name: bronze.sap_bw.zpsrepl1_021_sf_md_0workcenter__0costcenter
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/sap_bw/zpsrepl1_021_sf_md_0workcenter__0costcenter/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/sap_bw/zpsrepl1_021_sf_md_0workcenter__0costcenter/
+active: false
+schedule_groups:
+- 'daily_05_15'

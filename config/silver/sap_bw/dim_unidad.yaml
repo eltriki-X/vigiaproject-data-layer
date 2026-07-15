@@ -1,0 +1,19 @@
+target_table: silver.valor_ganado_semanal.dim_unidad
+source_table: bronze.sap_bw.zpscpre_04_003_sf_md_0unit
+pk_cols:
+- unidad_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  col_0_unit_level01_member_name: unidad_id
+  col_0_unit_level01_description: unidad_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - unidad_id
+schedule_groups:
+- 'daily_05_15'

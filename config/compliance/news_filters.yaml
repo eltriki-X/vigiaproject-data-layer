@@ -1,0 +1,17 @@
+rules:
+  - rule_type: date_from
+    rule_value: "2024-12-01 00:00:00"
+  - rule_type: language
+    rule_value: "en"
+  - rule_type: language
+    rule_value: "es"
+  - rule_type: subject
+    rule_value: "gcrim"
+  - rule_type: subject
+    rule_value: "gesanc"
+  - rule_type: subject
+    rule_value: "gtrade"
+  - rule_type: subject
+    rule_value: "grisk"
+  - rule_type: subject
+    rule_value: "ghum"

@@ -1,0 +1,14 @@
+target_table: gold.cdu_compliance.taxonomy_executives
+load_mode: overwrite
+pk_cols: []
+active: true
+cluster_cols: []
+description: null
+full_query_sql: |
+  SELECT
+    executive_factiva_code, associated_company_factiva_code, full_name, 
+    associated_company_name, company_ticker, last_name, first_name, 
+    company_sales, company_employees, job_title, news_coded_flag
+  FROM {{silver}}.compliance.taxonomy_executives
+schedule_groups:
+  - factiva_on_demand

@@ -1,0 +1,9 @@
+target_table: bronze.factiva.factiva_news_migration
+source_path: /Volumes/bronze/dl_config/landing/factiva/news_migration/
+file_format: json
+checkpoint_name: bronze.factiva.news_migration
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/factiva/news_migration/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/factiva/news_migration/
+active: false
+schedule_groups:
+- factiva_on_demand

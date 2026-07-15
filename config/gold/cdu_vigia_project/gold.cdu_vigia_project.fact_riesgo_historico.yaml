@@ -1,0 +1,13 @@
+target_table: gold.cdu_vigia_project.fact_riesgo_historico
+load_mode: overwrite
+pk_cols: []
+active: false
+cluster_cols: []
+description: null
+full_query_sql: |-
+  SELECT
+    f.risk_id, f.financial_factored_mean_current, f.financial_factored_mean_target, f.risk_name, f.status, f.owner, f.description, f.cause, f.consequence, f.remaining_budget, f.earliest_date_current, f.expiry_date_current, f.risk_response_strategy, f.score_target, f.access_level, f.financial_max_current, f.notes
+  FROM {{silver}}.riesgos.fact_riesgo f
+  WHERE 1 = 1
+schedule_groups:
+- daily_04_15

@@ -1,0 +1,97 @@
+trigger:
+  branches:
+    include:
+      - main
+      - dev
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  - name: DATABRICKS_CLIENT_ID
+    value: '$(SP_CLIENT_ID)'
+  - name: DATABRICKS_CLIENT_SECRET
+    value: '$(SP_CLIENT_SECRET)'
+  - name: DATABRICKS_TENANT_ID
+    value: '$(SP_TENANT_ID)'
+
+stages:
+- stage: ValidateAndDeployPre
+  displayName: 'Validar y Desplegar a Pre'
+  condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/develop'))
+  jobs:
+  - job: DeployPre
+    displayName: 'Deploy Bundle a Pre'
+    steps:
+    - task: UsePythonVersion@0
+      inputs:
+        versionSpec: '3.10'
+      displayName: 'Use Python 3.10'
+
+    - script: |
+        curl -fsSL https://raw.githubusercontent.com/databricks/setup-cli/main/setup.sh | sh
+      displayName: 'Instalar Databricks CLI'
+
+    - script: |
+        databricks bundle validate -t pre
+      displayName: 'Validar Bundle para Pre'
+      env:
+        ARM_CLIENT_ID: $(DATABRICKS_CLIENT_ID)
+        ARM_CLIENT_SECRET: $(DATABRICKS_CLIENT_SECRET)
+        ARM_TENANT_ID: $(DATABRICKS_TENANT_ID)
+
+    - script: |
+        databricks bundle deploy -t pre
+      displayName: 'Desplegar a Databricks Pre'
+      env:
+        ARM_CLIENT_ID: $(DATABRICKS_CLIENT_ID)
+        ARM_CLIENT_SECRET: $(DATABRICKS_CLIENT_SECRET)
+        ARM_TENANT_ID: $(DATABRICKS_TENANT_ID)
+
+    - script: |
+        databricks bundle run spokedata_setup -t pre
+      displayName: 'Ejecutar Setup (Provision & Sync) en Pre'
+      env:
+        ARM_CLIENT_ID: $(DATABRICKS_CLIENT_ID)
+        ARM_CLIENT_SECRET: $(DATABRICKS_CLIENT_SECRET)
+        ARM_TENANT_ID: $(DATABRICKS_TENANT_ID)
+
+- stage: ValidateAndDeployProd
+  displayName: 'Validar y Desplegar a Producción'
+  condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+  jobs:
+  - job: DeployProd
+    displayName: 'Deploy Bundle a Producción'
+    steps:
+    - task: UsePythonVersion@0
+      inputs:
+        versionSpec: '3.10'
+      displayName: 'Use Python 3.10'
+
+    - script: |
+        curl -fsSL https://raw.githubusercontent.com/databricks/setup-cli/main/setup.sh | sh
+      displayName: 'Instalar Databricks CLI'
+
+    - script: |
+        databricks bundle validate -t prod
+      displayName: 'Validar Bundle para Producción'
+      env:
+        ARM_CLIENT_ID: $(DATABRICKS_CLIENT_ID)
+        ARM_CLIENT_SECRET: $(DATABRICKS_CLIENT_SECRET)
+        ARM_TENANT_ID: $(DATABRICKS_TENANT_ID)
+
+    - script: |
+        databricks bundle deploy -t prod
+      displayName: 'Desplegar a Databricks Producción'
+      env:
+        ARM_CLIENT_ID: $(DATABRICKS_CLIENT_ID)
+        ARM_CLIENT_SECRET: $(DATABRICKS_CLIENT_SECRET)
+        ARM_TENANT_ID: $(DATABRICKS_TENANT_ID)
+
+    - script: |
+        databricks bundle run spokedata_setup -t prod
+      displayName: 'Ejecutar Setup (Provision & Sync) en Producción'
+      env:
+        ARM_CLIENT_ID: $(DATABRICKS_CLIENT_ID)
+        ARM_CLIENT_SECRET: $(DATABRICKS_CLIENT_SECRET)
+        ARM_TENANT_ID: $(DATABRICKS_TENANT_ID)

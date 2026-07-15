@@ -1,0 +1,24 @@
+target_table: gold.cdu_compliance.news_history
+load_mode: overwrite
+pk_cols: []
+active: true
+cluster_cols: []
+description: null
+full_query_sql: |
+  SELECT
+    source_name, ingestion_datetime, currency_codes, 
+    company_codes_association_ticker_exchange, title, snippet, 
+    company_codes_lineage_ticker_exchange, an, company_codes_occur_ticker_exchange, 
+    copyright, modification_date, industry_codes, language_code, 
+    company_codes_ticker_exchange, region_of_origin, company_codes_relevance, 
+    word_count, company_codes_about, byline, person_codes, 
+    company_codes_lineage, body, publication_datetime, publication_date, 
+    subject_codes, publisher_name, source_code, credit, 
+    art, company_codes_association, document_type, modification_datetime, 
+    company_codes, action, region_codes, market_index_codes, 
+    company_codes_about_ticker_exchange, company_codes_occur, section, 
+    company_codes_relevance_ticker_exchange
+  FROM {{silver}}.compliance.factiva_news_dedup
+schedule_groups:
+  - factiva_on_demand
+  - nrt_30_min

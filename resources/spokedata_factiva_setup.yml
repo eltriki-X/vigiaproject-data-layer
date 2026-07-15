@@ -1,0 +1,39 @@
+resources:
+  jobs:
+    spokedata_factiva_setup:
+      name: "[${bundle.target}] Spokedata Factiva Setup"
+      tasks:
+        - task_key: create_app_tables
+          max_retries: 1
+          notebook_task:
+            notebook_path: ../src/use_cases/compliance/00_create_app_tables.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+
+        - task_key: create_factiva_tables
+          max_retries: 1
+          notebook_task:
+            notebook_path: ../src/use_cases/compliance/05_create_factiva_tables.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+
+        - task_key: ingest_factiva_masters
+          depends_on:
+            - task_key: create_app_tables
+            - task_key: create_factiva_tables
+          max_retries: 1
+          notebook_task:
+            notebook_path: ../src/use_cases/compliance/10_ingest_factiva_masters.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+              config_schema: ${var.config_schema}
+
+        - task_key: publish_factiva_config
+          depends_on:
+            - task_key: ingest_factiva_masters
+          max_retries: 1
+          notebook_task:
+            notebook_path: ../src/use_cases/compliance/20_publish_factiva_config.py
+            base_parameters:
+              catalog_ops: ${var.catalog_ops}
+              config_schema: ${var.config_schema}

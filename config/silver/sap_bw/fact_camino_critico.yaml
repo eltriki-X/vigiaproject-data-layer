@@ -1,0 +1,67 @@
+target_table: silver.planificacion.fact_camino_critico
+source_table: bronze.sap_bw.zps_ccc01_001_fact_camino_critico
+pk_cols:
+- version_simulacion
+- pep_id
+- secuencia_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: fact
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  measures_065_ewmdm7_oj3_b2_s7_b9_y65_rdnv: holgura_total
+  measures_065_ewmdm7_oj3_b2_s7_b9_y65_rjzf: holgura_libre
+  measures_065_ewmdm7_oj3_b2_s7_b9_y65_rqaz: duracion_safran
+  measures_065_ewmdm7_oj3_b3_tg3_ihop830_c: duracion_lb
+  measures_065_ewmdm7_oj3_b3_tg3_ihop89_bw: duracion_real
+  measures_065_ewmdm7_oj3_bduqy6_ir37_wck: avance_lb
+  col_0_me_ps_vers_level01_member_name: version_simulacion
+  zbwpsntws_level01_member_name: grafo_simulacion_id
+  zbwpsnwas_0_plant_level01_member_name: planta_id
+  zbwpsnwas_0_wbs_elemt_level01_member_name: pep_id
+  zbwpsnwas_0_workcenter_level01_member_name: puesto_trabajo_id
+  zbwpsnwas_level01_member_name: operacion_simulacion_id
+  zps_descc_level01_member_name: descripcion
+  zpsfefinl_level01_member_name: fecha_estimada_fin_lb
+  zpsfefinr_level01_member_name: fecha_fin_real
+  zpsfefins_level01_member_name: fecha_estimada_fin
+  zpsfeinil_level01_member_name: fecha_estimada_inicio_lb
+  zpsnetid_level01_member_name: safran_id
+  zpsfeinir_level01_member_name: fecha_inicio_real
+  zpsfeinis_level01_member_name: fecha_estimada_inicio
+  zpsseqsf_level01_member_name: secuencia_id
+  col_0_project_level01_member_name: proyecto_id
+cast_map:
+  holgura_total: double
+  holgura_libre: double
+  duracion_safran: double
+  duracion_lb: double
+  duracion_real: double
+  avance_lb: double
+  fecha_estimada_fin_lb:
+    type: date
+    format: yyyyMMdd
+  fecha_fin_real:
+    type: date
+    format: yyyyMMdd
+  fecha_estimada_fin:
+    type: date
+    format: yyyyMMdd
+  fecha_estimada_inicio_lb:
+    type: date
+    format: yyyyMMdd
+  fecha_inicio_real:
+    type: date
+    format: yyyyMMdd
+  fecha_estimada_inicio:
+    type: date
+    format: yyyyMMdd
+dq_rules:
+  not_null:
+  - version_simulacion
+  - pep_id
+  - secuencia_id
+schedule_groups:
+- 'daily_05_15'

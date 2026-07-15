@@ -1,0 +1,9 @@
+target_table: bronze.factiva.taxonomy_news_subjects
+source_path: /Volumes/bronze/dl_config/landing/factiva/taxonomy/news_subjects/
+file_format: avro
+checkpoint_name: bronze.factiva.taxonomy_news_subjects
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/factiva/taxonomy_news_subjects/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/factiva/taxonomy_news_subjects/
+active: true
+schedule_groups:
+- factiva_on_demand

@@ -1,0 +1,17 @@
+target_table: silver.riesgos.fact_riesgo
+source_table: bronze.risk_fileserver.extraccion_manual_predict
+pk_cols:
+- risk_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: fact
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map: {}
+cast_map: {}
+dq_rules:
+  not_null:
+  - risk_id
+schedule_groups:
+- 'daily_04_15'

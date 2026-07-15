@@ -1,0 +1,9 @@
+target_table: bronze.sap_bw.zpscpre_04_003_sf_md_zbwpspros
+source_path: /Volumes/bronze/dl_config/landing/sap_bw/zpscpre_04_zpscpre_04_003_sf/master_data/zbwpspros/
+file_format: csv
+checkpoint_name: bronze.sap_bw.zpscpre_04_003_sf_md_zbwpspros
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/sap_bw/zpscpre_04_003_sf_md_zbwpspros/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/sap_bw/zpscpre_04_003_sf_md_zbwpspros/
+active: false
+schedule_groups:
+- 'daily_05_15'

@@ -1,0 +1,19 @@
+target_table: silver.valor_ganado_costes_reales.dim_suboperacion
+source_table: bronze.sap_bw.zpsrepl1_021_sf_md_zbwpsosub__0acty_elemt
+pk_cols:
+- suboperacion_id
+dedupe_order_expr: _ingest_ts desc, _process_date desc
+table_type: dim
+struct_column: ''
+active: false
+cluster_cols: []
+description: null
+rename_map:
+  zbwpsosub_0_acty_elemt_level01_member_name: suboperacion_id
+  zbwpsosub_0_acty_elemt_level01_description: suboperacion_descripcion
+cast_map: {}
+dq_rules:
+  not_null:
+  - suboperacion_id
+schedule_groups:
+- 'daily_05_15'

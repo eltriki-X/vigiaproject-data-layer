@@ -1,0 +1,14 @@
+target_table: silver.compliance.taxonomy_executives
+source_table: bronze.factiva.taxonomy_executives
+pk_cols:
+dedupe_order_expr:
+table_type: snapshot
+struct_column: ''
+active: true
+cluster_cols: []
+description: null
+rename_map: {}
+cast_map: {}
+dq_rules:
+schedule_groups:
+- 'factiva_on_demand'

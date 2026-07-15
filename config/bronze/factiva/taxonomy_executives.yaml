@@ -1,0 +1,9 @@
+target_table: bronze.factiva.taxonomy_executives
+source_path: /Volumes/bronze/dl_config/landing/factiva/taxonomy/executives/
+file_format: avro
+checkpoint_name: bronze.factiva.taxonomy_executives
+checkpoint_path: /Volumes/bronze/dl_config/autoloader_state/factiva/taxonomy_executives/
+schema_path: /Volumes/bronze/dl_config/autoloader_state/factiva/taxonomy_executives/
+active: true
+schedule_groups:
+- factiva_on_demand

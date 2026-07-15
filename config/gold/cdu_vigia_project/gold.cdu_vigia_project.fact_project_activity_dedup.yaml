@@ -1,0 +1,13 @@
+target_table: gold.cdu_vigia_project.fact_project_activity_dedup
+load_mode: overwrite
+pk_cols: []
+active: false
+cluster_cols: []
+description: null
+full_query_sql: |-
+  SELECT
+    f.activity_id, f.camino_critico, f.f110_etapa_code, f.f110_etapa_description, f.f110_producto_code, f.f110_producto_description, f.project
+  FROM {{silver}}.planificacion.fact_project_activity_dedup f
+  WHERE 1 = 1
+schedule_groups:
+- daily_04_15
